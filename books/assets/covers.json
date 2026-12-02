@@ -63,6 +63,10 @@
   525,
   840
  ],
+ "beyond-the-text-code": [
+  525,
+  840
+ ],
  "business-hacked": [
   594,
   840
@@ -291,6 +295,10 @@
   594,
   840
  ],
+ "public-doesnt-mean-permission": [
+  525,
+  840
+ ],
  "rise-above": [
   538,
   840
@@ -359,7 +367,19 @@
   512,
   800
  ],
+ "the-accessible-indie-ebook": [
+  525,
+  840
+ ],
  "the-age-check-without-the-id": [
+  525,
+  840
+ ],
+ "the-ai-monitoring-audit": [
+  525,
+  840
+ ],
+ "the-cloud-exit-playbook": [
   525,
   840
  ],
@@ -368,6 +388,14 @@
   840
  ],
  "the-honest-checkout": [
+  525,
+  840
+ ],
+ "the-immutable-data-problem": [
+  525,
+  840
+ ],
+ "the-invisible-camera": [
   525,
   840
  ],
@@ -384,6 +412,18 @@
   840
  ],
  "the-quantum-question": [
+  525,
+  840
+ ],
+ "the-re-identification-test": [
+  525,
+  840
+ ],
+ "the-restore-test": [
+  525,
+  840
+ ],
+ "the-sbom-starter-kit": [
   525,
   840
  ],
