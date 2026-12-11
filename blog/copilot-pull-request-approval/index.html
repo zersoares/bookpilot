@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copilot Can Approve Your Pull Request. Should That Be Enough to Merge? — BookPilot AI Blog</title>
+<meta name="description" content="Copilot approvals can count toward required reviews. Build a risk-based merge policy that separates AI sign-off from release accountability.">
+<meta name="keywords" content="Copilot pull request approval, AI code review, merge policy, software accountability, AI Governance">
+<link rel="canonical" href="https://bookpilot.org/blog/copilot-pull-request-approval/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="BookPilot AI"><meta property="og:title" content="Copilot Can Approve Your Pull Request. Should That Be Enough to Merge?"><meta property="og:description" content="Copilot approvals can count toward required reviews. Build a risk-based merge policy that separates AI sign-off from release accountability."><meta property="og:url" content="https://bookpilot.org/blog/copilot-pull-request-approval/"><meta property="og:image" content="https://bookpilot.org/assets/blog/copilot-pull-request-approval.jpg"><meta property="og:image:alt" content="A desktop monitor showing an abstract review list of grey bars with a green check mark, a red pen and blank index cards on a light wooden desk">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Copilot Can Approve Your Pull Request. Should That Be Enough to Merge?"><meta name="twitter:description" content="Copilot approvals can count toward required reviews. Build a risk-based merge policy that separates AI sign-off from release accountability."><meta name="twitter:image" content="https://bookpilot.org/assets/blog/copilot-pull-request-approval.jpg">
+<meta property="article:author" content="BookPilot Editorial Team"><meta property="article:section" content="AI Governance"><meta property="article:published_time" content="2026-12-21">
+<link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/fonts/fonts.css"><link rel="stylesheet" href="../../assets/css/blog.css"><link rel="stylesheet" href="/assets/css/home-arrow.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Copilot Can Approve Your Pull Request. Should That Be Enough to Merge?",
+  "description": "Copilot approvals can count toward required reviews. Build a risk-based merge policy that separates AI sign-off from release accountability.",
+  "url": "https://bookpilot.org/blog/copilot-pull-request-approval/",
+  "mainEntityOfPage": "https://bookpilot.org/blog/copilot-pull-request-approval/",
+  "image": "https://bookpilot.org/assets/blog/copilot-pull-request-approval.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "BookPilot Editorial Team",
+    "description": "The BookPilot Editorial Team publishes practical guides on AI, privacy and publishing for BookPilot AI."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "BookPilot AI",
+    "url": "https://bookpilot.org/"
+  },
+  "datePublished": "2026-12-21",
+  "dateModified": "2026-12-21",
+  "articleSection": "AI Governance",
+  "inLanguage": "en",
+  "wordCount": 1259,
+  "keywords": "Copilot pull request approval, AI code review, merge policy, software accountability, AI Governance"
+}</script></head>
+<body><a class="bp-skip-link" href="#main">Skip to content</a>
+<header class="bp-nav"><div class="bp-nav__inner">
+<a class="bp-logo" href="https://bookpilot.org/"><span class="bp-logo__mark" aria-hidden="true"></span>BookPilot <span class="bp-logo__ai">AI</span></a>
+<nav class="bp-nav__links" aria-label="Sections">
+<a class="bp-nav__link" href="https://bookpilot.org/#write">Write a book</a>
+<a class="bp-nav__link" href="https://bookpilot.org/book-auditor/">Book Quality Auditor</a>
+<a class="bp-nav__link" href="https://bookpilot.org/#how">How it works</a>
+<a class="bp-nav__link" href="https://bookpilot.org/#pricing">Pricing</a>
+<a class="bp-nav__link" href="https://bookpilot.org/#faq">FAQ</a>
+<a class="bp-nav__link" href="https://bookpilot.org/books/">Books</a>
+<a class="bp-nav__link" href="../" aria-current="page">Blog</a>
+</nav>
+<div class="bp-nav__actions"><a class="bp-btn bp-btn--ghost bp-btn--sm" href="https://bookpilot.org/app#/signin">Sign in</a><a class="bp-btn bp-btn--primary bp-btn--sm" href="https://bookpilot.org/app#/signup">Start free</a></div>
+</div></header>
+<nav class="home-arrow home-arrow--top" aria-label="Back to home"><a href="/" aria-label="Back to home"><span class="home-arrow__icon" aria-hidden="true">←</span> Home</a></nav>
+<main id="main"><article class="article">
+<p><a href="../">← All articles</a></p>
+<span class="badge">AI Governance</span>
+<h1>Copilot Can Approve Your Pull Request. Should That Be Enough to Merge?</h1>
+<p class="lead">An AI approval is a review signal, not a transfer of responsibility. Small teams need explicit rules for the changes that deserve additional evidence and human judgement.</p>
+<div class="byline"><span class="avatar" aria-hidden="true">BP</span><span>By <strong>BookPilot Editorial Team</strong> · <time datetime="2026-12-21">2026-12-21</time> · 6 min read</span></div>
+<figure class="article-banner"><img src="/assets/blog/copilot-pull-request-approval.jpg" alt="A desktop monitor showing an abstract review list of grey bars with a green check mark, a red pen and blank index cards on a light wooden desk" width="1280" height="720" loading="eager" decoding="async"></figure>
+<nav class="toc" aria-label="Table of contents"><strong>On this page</strong><ol><li><a href="#a-green-approval-answers-a-narrow-question">A green approval answers a narrow question</a></li>
+<li><a href="#what-changed-in-octoberand-what-changed-again">What changed in October—and what changed again</a></li>
+<li><a href="#separate-review-verification-and-release-ownership">Separate review, verification and release ownership</a></li>
+<li><a href="#classify-changes-by-consequence-not-line-count">Classify changes by consequence, not line count</a></li>
+<li><a href="#do-not-confuse-path-controls-with-complete-risk-classification">Do not confuse path controls with complete risk classification</a></li>
+<li><a href="#ask-what-the-reviewer-could-actually-see">Ask what the reviewer could actually see</a></li>
+<li><a href="#give-an-approval-a-reproducible-evidence-package">Give an approval a reproducible evidence package</a></li>
+<li><a href="#review-the-policy-as-well-as-the-code">Review the policy as well as the code</a></li>
+<li><a href="#go-deeper">Go deeper</a></li>
+<li><a href="#sources">Sources</a></li>
+</ol></nav>
+<h2 id="a-green-approval-answers-a-narrow-question">A green approval answers a narrow question</h2>
+<p>A pull request has passing checks and an approving review. The button is green. For a busy team, that can feel like the end of the decision.</p>
+<p>But an approval only means what your review process makes it mean. It might represent a careful examination of the change, an automated assessment of part of the diff, or a judgement made without important business context.</p>
+<p>GitHub now allows Copilot to contribute an approval that counts toward required approvals when the feature is enabled. That is a meaningful workflow change. It is also a good reason to decide what your team expects before a green signal becomes a habit.</p>
+<p>The important question is not whether AI may help review code. It is which decisions your organisation is comfortable making on that evidence alone.</p>
+<h2 id="what-changed-in-octoberand-what-changed-again">What changed in October—and what changed again</h2>
+<p>In its <a href="https://github.blog/changelog/2026-10-28-copilot-code-review-merge-with-confidence-with-max-and-approvals/">28 October announcement</a>, GitHub made Copilot approvals generally available and introduced Max review effort in public preview. The announcement lists availability across Copilot Pro, Pro+, Max, Business and Enterprise plans.</p>
+<p>Approvals are off by default. Administrators can enable them at enterprise, organisation or repository level, and repository administrators can choose which file paths Copilot may approve. GitHub says new commits dismiss the approval, after which a fresh review can be requested.</p>
+<p>Max uses multiple independent review agents and combines their findings. GitHub also says it takes longer and consumes more AI credits than Lite or Balanced. More analysis is not the same thing as a guarantee that a particular defect will be found.</p>
+<p>There is a newer update too. On <a href="https://github.blog/changelog/2026-11-06-copilot-code-review-api-management-and-review-overview-updates/">6 November</a>, GitHub announced API management changes, explicit attribution fields and a more compact review overview. Its “Files not reviewed” section brings skipped and content-excluded files together. That is a useful reminder to inspect coverage, not merely the approval badge.</p>
+<h2 id="separate-review-verification-and-release-ownership">Separate review, verification and release ownership</h2>
+<p>These three questions should remain distinct:</p>
+<ul>
+<li>Has someone or something identified likely problems in the proposed change?</li>
+<li>What evidence shows the important behaviour works?</li>
+<li>Who is responsible for deciding that the remaining risk is acceptable?</li>
+</ul>
+<p>An AI review can contribute to the first question. Tests, demonstrations and other checks contribute to the second. Your organisation still needs an answer to the third.</p>
+<p>This is a suggested governance distinction, not a statement that every pull request legally requires a human approval. The right process depends on the product, the change and applicable obligations.</p>
+<p>For a small team, the benefit is clarity. A release owner should not discover after an incident that everyone assumed the tool had taken responsibility. The tool generated an assessment. The business chose how to use it.</p>
+<p>To structure that discussion, adapt the questions about reviewer authority, information and ability to intervene in GDPRGard’s <a href="https://gdprgard.eu/ai-oversight-checklist">human oversight checklist</a>. Use it as a discussion aid here: its Article 22 focus does not mean ordinary code review falls within that provision.</p>
+<h2 id="classify-changes-by-consequence-not-line-count">Classify changes by consequence, not line count</h2>
+<p>A short change can have a large effect. A minor-looking edit to a tenant filter, a billing calculation or a password-reset flow may deserve more scrutiny than a long update to static documentation.</p>
+<p>A suggested policy starts by identifying high-consequence areas: identity, authorisation, customer-data access, money movement, deletion and changes that are difficult to reverse. Keep the categories tied to your actual application rather than copying a generic list indefinitely.</p>
+<p>Then decide what evidence each category needs. A documentation correction might proceed through ordinary automated checks and routine review. A change to record access might require a negative test demonstrating that another tenant’s records remain inaccessible and a human who understands the data model.</p>
+<p>The principle is not “humans for everything.” It is “stronger evidence where being wrong would matter more.” That makes a constrained team’s attention more useful.</p>
+<h2 id="do-not-confuse-path-controls-with-complete-risk-classification">Do not confuse path controls with complete risk classification</h2>
+<p>GitHub’s ability to limit approval by file path is helpful, but a file path is only an approximation of impact. A utility used across authentication and reporting may affect both even if it sits in a neutral-looking directory.</p>
+<p>Suggested practice: use path restrictions as one layer and ask authors to declare consequential behaviour changes in the PR description. Reviewers should be able to challenge that classification.</p>
+<p>A change that updates a shared dependency may also change behaviour outside the edited files. An approval policy should therefore consider migrations, configuration and dependency updates, not just application source code.</p>
+<p>Keep this manageable. A concise question—“Could this change alter who can see, change or lose data?”—can reveal more than an elaborate checkbox nobody reads. Follow the answer with a named test or review task.</p>
+<h2 id="ask-what-the-reviewer-could-actually-see">Ask what the reviewer could actually see</h2>
+<p>The November overview update makes exclusions more visible, but the responsibility to read them remains with the team. A review that did not examine a sensitive file should not be interpreted as evidence that the file is safe.</p>
+<p>Suggested checks include whether generated files were excluded, whether the reviewer had relevant custom instructions and whether important business constraints were documented anywhere the review could use them.</p>
+<p>The November announcement also says APIs can expose review effort when metadata is available and identify skills, MCP servers and custom instructions reported as sources for comments. That can improve traceability, but reported sources are not proof of a complete reasoning process.</p>
+<p>If a critical decision depends on a condition the reviewer could not know, add direct evidence of that condition. Do not expect a model to infer an undocumented contractual promise or a customer-specific migration constraint.</p>
+<h2 id="give-an-approval-a-reproducible-evidence-package">Give an approval a reproducible evidence package</h2>
+<p>A suggested merge record can be short:</p>
+<ol>
+<li>The intended behaviour and the important behaviour that must not change.</li>
+<li>The risk category and the reason for it.</li>
+<li>Tests run against the reviewed commit, including relevant negative cases.</li>
+<li>Review findings resolved, dismissed with reasons or explicitly accepted.</li>
+<li>Files or areas not reviewed automatically.</li>
+<li>A rollback or recovery approach when appropriate.</li>
+<li>The person authorising the release under the team’s policy.</li>
+</ol>
+<p>This is not a demand for a second bureaucracy beside GitHub. Put the information in the PR so it stays with the decision.</p>
+<p>If new commits materially change the risk, revisit the evidence rather than treating an earlier conversation as permanently valid. GitHub’s dismissal of the AI approval helps prevent stale sign-off, but it cannot update the team’s business assumptions for them.</p>
+<h2 id="review-the-policy-as-well-as-the-code">Review the policy as well as the code</h2>
+<p>After adopting AI approvals, examine a small sample of merged changes. Look for missing context, misleading clean reviews and unnecessary friction. Avoid turning the number of AI comments into a productivity score.</p>
+<p>A reviewer that produces many comments is not necessarily finding the problems that matter. A quiet review is not necessarily wrong either. The useful evidence is whether findings were accurate and whether the release process caught consequential mistakes.</p>
+<p>Do not assume multiple models provide fully independent judgement. GitHub describes their workflow, but the announcement does not establish a universal failure rate for your codebase.</p>
+<p>AI review can make a small team more capable. It works best when its role is clear: another source of evidence inside an accountable engineering process, not a substitute for deciding what is safe to ship.</p>
+<h2 id="go-deeper">Go deeper</h2>
+<p>👉 For the broader business question, explore <a href="https://bookpilot.org/books/who-is-responsible-ai/"><em>Who Is Responsible When AI Makes a Mistake?</em></a>. Its published English-language description covers AI accountability, human oversight, complaint handling and a simple governance policy—not GitHub-specific implementation instructions.</p>
+<h2 id="sources">Sources</h2>
+<ol>
+<li><a href="https://github.blog/changelog/2026-10-28-copilot-code-review-merge-with-confidence-with-max-and-approvals/">GitHub: Copilot code review—Max and approvals, 28 October 2026</a>.</li>
+<li><a href="https://github.blog/changelog/2026-11-06-copilot-code-review-api-management-and-review-overview-updates/">GitHub: Copilot code review—API management and review overview updates, 6 November 2026</a>.</li>
+</ol>
+<aside class="author-box"><span class="avatar" aria-hidden="true">BP</span><div><h2 style="margin-top:0;font-size:1.1rem">About the author — BookPilot Editorial Team</h2><p>The BookPilot Editorial Team publishes practical guides on AI, privacy and publishing for BookPilot AI.</p></div></aside>
+<aside class="cta"><h2>Turn your idea into a book — and find its readers</h2><p>BookPilot helps you build a professionally structured book from one idea, then find readers and run the campaign in the same place.</p><p><a class="bp-btn bp-btn--primary bp-btn--lg" href="https://bookpilot.org/books/">Browse books on BookPilot</a> <a class="bp-btn bp-btn--secondary bp-btn--lg" href="https://bookpilot.org/app#/signup">Start free</a></p><p class="meta">Free plan, no card required. Your manuscript is never used to train any AI model.</p>
+</aside>
+</article></main><nav class="home-arrow home-arrow--bottom" aria-label="Back to home"><a href="/" aria-label="Back to home"><span class="home-arrow__icon" aria-hidden="true">←</span> Back to home</a></nav>
+<footer class="bp-footer"><div class="bp-footer__inner">
+<div><a class="bp-logo" href="https://bookpilot.org/"><span class="bp-logo__mark" aria-hidden="true"></span>BookPilot <span class="bp-logo__ai">AI</span></a><p>Your AI marketing manager for books. Upload your book, find your readers, create your ads, launch your campaign, and discover which ads actually sell.</p></div>
+<div><h4>Product</h4><ul><li><a href="https://bookpilot.org/#how">How it works</a></li><li><a href="https://bookpilot.org/books/">Books</a></li><li><a href="https://bookpilot.org/book-auditor/">Book Quality Auditor</a></li><li><a href="../">Blog</a></li><li><a href="https://bookpilot.org/sell-your-book/">Sell your book</a></li></ul></div>
+<div><h4>Account</h4><ul><li><a href="https://bookpilot.org/app#/signup">Create an account</a></li><li><a href="https://bookpilot.org/app#/signin">Sign in</a></li></ul></div>
+<div><h4>Legal</h4><ul><li><a href="https://bookpilot.org/privacy.html">Privacy policy</a></li><li><a href="https://bookpilot.org/terms.html">Terms of service</a></li><li><a href="https://bookpilot.org/cookies.html">Cookie policy</a></li><li><a href="https://bookpilot.org/contact/">Contact</a></li></ul></div>
+</div><div class="bp-footer__legal">© 2026 BookPilot AI. Advertising results depend on your book, your market and your budget — nothing here is a promise of sales. Articles are general information, not legal advice. <span>Built in Europe</span></div></footer></body></html>

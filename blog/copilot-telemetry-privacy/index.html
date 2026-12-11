@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your AI Audit Logs May Be Collecting More Than You Think — BookPilot AI Blog</title>
+<meta name="description" content="Measure Copilot use without collecting everything. Separate identity, prompts and tool content, then design a smaller, clearer logging policy.">
+<meta name="keywords" content="GitHub Copilot telemetry privacy, AI audit logs, OpenTelemetry, data minimisation, GDPR &amp; Privacy">
+<link rel="canonical" href="https://bookpilot.org/blog/copilot-telemetry-privacy/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="BookPilot AI"><meta property="og:title" content="Your AI Audit Logs May Be Collecting More Than You Think"><meta property="og:description" content="Measure Copilot use without collecting everything. Separate identity, prompts and tool content, then design a smaller, clearer logging policy."><meta property="og:url" content="https://bookpilot.org/blog/copilot-telemetry-privacy/"><meta property="og:image" content="https://bookpilot.org/assets/blog/copilot-telemetry-privacy.jpg"><meta property="og:image:alt" content="A closed navy notebook with a brass padlock beside a laptop with a dark screen and a cup of tea on a navy desk">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Your AI Audit Logs May Be Collecting More Than You Think"><meta name="twitter:description" content="Measure Copilot use without collecting everything. Separate identity, prompts and tool content, then design a smaller, clearer logging policy."><meta name="twitter:image" content="https://bookpilot.org/assets/blog/copilot-telemetry-privacy.jpg">
+<meta property="article:author" content="BookPilot Editorial Team"><meta property="article:section" content="GDPR &amp; Privacy"><meta property="article:published_time" content="2026-12-19">
+<link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/fonts/fonts.css"><link rel="stylesheet" href="../../assets/css/blog.css"><link rel="stylesheet" href="/assets/css/home-arrow.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Your AI Audit Logs May Be Collecting More Than You Think",
+  "description": "Measure Copilot use without collecting everything. Separate identity, prompts and tool content, then design a smaller, clearer logging policy.",
+  "url": "https://bookpilot.org/blog/copilot-telemetry-privacy/",
+  "mainEntityOfPage": "https://bookpilot.org/blog/copilot-telemetry-privacy/",
+  "image": "https://bookpilot.org/assets/blog/copilot-telemetry-privacy.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "BookPilot Editorial Team",
+    "description": "The BookPilot Editorial Team publishes practical guides on AI, privacy and publishing for BookPilot AI."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "BookPilot AI",
+    "url": "https://bookpilot.org/"
+  },
+  "datePublished": "2026-12-19",
+  "dateModified": "2026-12-19",
+  "articleSection": "GDPR & Privacy",
+  "inLanguage": "en",
+  "wordCount": 1402,
+  "keywords": "GitHub Copilot telemetry privacy, AI audit logs, OpenTelemetry, data minimisation, GDPR & Privacy"
+}</script></head>
+<body><a class="bp-skip-link" href="#main">Skip to content</a>
+<header class="bp-nav"><div class="bp-nav__inner">
+<a class="bp-logo" href="https://bookpilot.org/"><span class="bp-logo__mark" aria-hidden="true"></span>BookPilot <span class="bp-logo__ai">AI</span></a>
+<nav class="bp-nav__links" aria-label="Sections">
+<a class="bp-nav__link" href="https://bookpilot.org/#write">Write a book</a>
+<a class="bp-nav__link" href="https://bookpilot.org/book-auditor/">Book Quality Auditor</a>
+<a class="bp-nav__link" href="https://bookpilot.org/#how">How it works</a>
+<a class="bp-nav__link" href="https://bookpilot.org/#pricing">Pricing</a>
+<a class="bp-nav__link" href="https://bookpilot.org/#faq">FAQ</a>
+<a class="bp-nav__link" href="https://bookpilot.org/books/">Books</a>
+<a class="bp-nav__link" href="../" aria-current="page">Blog</a>
+</nav>
+<div class="bp-nav__actions"><a class="bp-btn bp-btn--ghost bp-btn--sm" href="https://bookpilot.org/app#/signin">Sign in</a><a class="bp-btn bp-btn--primary bp-btn--sm" href="https://bookpilot.org/app#/signup">Start free</a></div>
+</div></header>
+<nav class="home-arrow home-arrow--top" aria-label="Back to home"><a href="/" aria-label="Back to home"><span class="home-arrow__icon" aria-hidden="true">←</span> Home</a></nav>
+<main id="main"><article class="article">
+<p><a href="../">← All articles</a></p>
+<span class="badge">GDPR &amp; Privacy</span>
+<h1>Your AI Audit Logs May Be Collecting More Than You Think</h1>
+<p class="lead">AI observability can create another copy of sensitive information. Start with the question the team needs to answer, then collect only the evidence needed to answer it.</p>
+<div class="byline"><span class="avatar" aria-hidden="true">BP</span><span>By <strong>BookPilot Editorial Team</strong> · <time datetime="2026-12-19">2026-12-19</time> · 7 min read</span></div>
+<figure class="article-banner"><img src="/assets/blog/copilot-telemetry-privacy.jpg" alt="A closed navy notebook with a brass padlock beside a laptop with a dark screen and a cup of tea on a navy desk" width="1280" height="720" loading="eager" decoding="async"></figure>
+<nav class="toc" aria-label="Table of contents"><strong>On this page</strong><ol><li><a href="#we-need-visibility-is-not-a-collection-policy">“We need visibility” is not a collection policy</a></li>
+<li><a href="#the-october-update-separates-identity-from-content">The October update separates identity from content</a></li>
+<li><a href="#defaults-are-a-starting-point-not-a-complete-answer">Defaults are a starting point, not a complete answer</a></li>
+<li><a href="#novembers-update-makes-gaps-more-visible">November’s update makes gaps more visible</a></li>
+<li><a href="#design-a-logging-matrix-around-questions">Design a logging matrix around questions</a></li>
+<li><a href="#follow-the-data-after-the-collector">Follow the data after the collector</a></li>
+<li><a href="#decide-when-collection-stops">Decide when collection stops</a></li>
+<li><a href="#tell-the-team-what-the-system-observes">Tell the team what the system observes</a></li>
+<li><a href="#better-observability-starts-with-restraint">Better observability starts with restraint</a></li>
+<li><a href="#go-deeper">Go deeper</a></li>
+<li><a href="#sources">Sources</a></li>
+</ol></nav>
+<h2 id="we-need-visibility-is-not-a-collection-policy">“We need visibility” is not a collection policy</h2>
+<p>A small development team wants to know whether its AI coding tools are useful. Someone enables more logging. Soon the observability platform contains not only usage information but also commands, file contents and fragments of the work itself.</p>
+<p>That is a hypothetical scenario, not a claim about your configuration. It captures a decision worth making deliberately: measuring a tool and recording what people do inside it are different activities.</p>
+<p>The distinction is especially relevant after GitHub’s October telemetry update and its November changes to usage reporting. More visibility is available. The sensible response is not necessarily to turn on every available field.</p>
+<p>Start by asking what decision the data is supposed to support. If the answer is vague, the collection plan probably is too.</p>
+<h2 id="the-october-update-separates-identity-from-content">The October update separates identity from content</h2>
+<p>GitHub’s <a href="https://github.blog/changelog/2026-10-12-client-telemetry-user-attribution-and-configurable-capture/">12 October announcement</a> describes configurable capture for Copilot CLI, the Copilot app and VS Code sessions using Agent Host.</p>
+<p>Its identity setting can add a GitHub account name, a local operating-system account name and a host name to OpenTelemetry data. Identity capture is off by default and is separate from the existing pseudonymous user identifier.</p>
+<p>The same announcement identifies five independently controllable content classes: prompts, responses, tool arguments, tool output and policy detail. Each is off by default. GitHub warns that these classes can include source code, file contents, commands, tool results and workspace or user-profile paths.</p>
+<p>That warning deserves more attention than a dashboard screenshot. A field called “tool output” may contain business information, not simply a harmless status code. A filesystem path may reveal a person’s name or the name of a confidential client project.</p>
+<h2 id="defaults-are-a-starting-point-not-a-complete-answer">Defaults are a starting point, not a complete answer</h2>
+<p>GitHub says explicit managed values take precedence over local settings, SDK configuration and environment variables. Its legacy <code>captureContent</code> setting remains a shorthand for the content classes but does not enable identity capture.</p>
+<p>In practice, the question is therefore not just “What does the default do?” It is “What is the effective configuration for these users on these clients?”</p>
+<p>A suggested verification step is to run a controlled session with fictional data, inspect the received events and compare them with the intended collection policy. Do not assume a setting name fully describes every value that can appear downstream.</p>
+<p>Also distinguish this configurable client capture from the separate usage metrics API. Both concern visibility, but they are not interchangeable evidence streams. An update to usage-report fields is not a direction to enable raw prompt capture.</p>
+<h2 id="novembers-update-makes-gaps-more-visible">November’s update makes gaps more visible</h2>
+<p>On <a href="https://github.blog/changelog/2026-11-05-usage-metrics-api-flags-telemetry-and-version-gaps/">5 November</a>, GitHub added usage-report fields showing missing client telemetry and IDE or extension versions below usage-metrics minimums.</p>
+<p>The announcement says a user can still count as active while detailed usage events are missing. Possible causes include outdated software, disabled editor telemetry and network restrictions. It also says unavailable values are not equivalent to false or zero.</p>
+<p>Those details matter for management decisions. A sparse report is not reliable evidence that someone did no useful work, avoided the tool or violated policy. Diagnose the measurement before drawing conclusions about a person.</p>
+<p>Access is also scoped: the relevant metrics policy must be enabled, and the announcement identifies authorised enterprise or organisation roles. Treat access to employee-level reports as a deliberate governance decision, not an incidental benefit of being technically able to open them.</p>
+<p>Since then, GitHub has added more detail to usage reporting. On <a href="https://github.blog/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/">2 December</a>, usage reports that include a username gained a user ID (<code>user_id</code>) column, which GitHub says can identify usage from deleted accounts and match report rows to audit-log events. On <a href="https://github.blog/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/">4 December</a>, the user-level reports in the usage metrics API added each user’s pull request activity. Both are reasons to keep reviewing which identifiers your reports hold and who can see them.</p>
+<h2 id="design-a-logging-matrix-around-questions">Design a logging matrix around questions</h2>
+<p>Here is a suggested method for a small EU team. For each business question, write down the least revealing evidence that could answer it.</p>
+<p><strong>Question: Are we adopting the tool?</strong> Start by considering aggregate activity rather than full prompts or named individual histories. Document what the metric can and cannot tell you.</p>
+<p><strong>Question: Why did a workflow fail?</strong> Consider error categories, client versions and task identifiers before collecting the full input or output. If content is genuinely necessary, narrow the diagnostic session and use fictional material where possible.</p>
+<p><strong>Question: Who initiated a sensitive operation?</strong> Named attribution may be relevant, but it should not automatically bring every prompt and tool response with it. Separate the identity decision from the content decision.</p>
+<p>For each row, record purpose, fields, recipients, retention and the person responsible for approving a change. This is a suggested operational template, not a legal safe harbour or a setting supplied by GitHub.</p>
+<p>If you need a starting point for the broader AI-use policy behind that matrix, GDPRGard’s <a href="https://gdprgard.eu/ai-compliance-pack">AI Tools Compliance Pack</a> includes data minimisation notes and vendor questions; adapt them to your logging purposes rather than treating them as Copilot settings.</p>
+<h2 id="follow-the-data-after-the-collector">Follow the data after the collector</h2>
+<p>The initial capture setting is only the start of the data journey. Ask where events are sent, which people can search them, which vendors process them and whether exports or backups preserve additional copies.</p>
+<p>A prompt containing client information may move from a coding session into a monitoring service, a troubleshooting export and a support conversation. The fictional example illustrates why a logging review should include destinations, not just source fields.</p>
+<p>Suggested safeguards include restricting search access, separating operational summaries from content-bearing diagnostic records and preventing logs from becoming an informal knowledge base of customer information.</p>
+<p>Be particularly careful with automatic forwarding. A log notification copied into a broadly visible chat channel can undo a careful access decision at the monitoring platform. Review the complete route to the reader, not merely the transport to the collector.</p>
+<h2 id="decide-when-collection-stops">Decide when collection stops</h2>
+<p>Retention is often where a reasonable diagnostic exercise becomes an indefinite archive. Someone enables a verbose mode to resolve a problem, resolves the problem and forgets the mode is still running.</p>
+<p>A suggested policy is to attach an owner and an end condition to temporary content capture. When that condition is met, confirm both that collection has stopped and that already collected records are handled under the agreed retention decision.</p>
+<p>Do not invent a universal retention period. Different purposes may justify different decisions, and a duration copied from another company does not explain your own need.</p>
+<p>For EU organisations, personal-data questions require the appropriate legal assessment alongside technical configuration. This article is a logging-design workflow, not a determination of lawful basis, employee-monitoring legality or GDPR compliance for a particular business.</p>
+<h2 id="tell-the-team-what-the-system-observes">Tell the team what the system observes</h2>
+<p>People should not have to reverse-engineer a telemetry configuration to understand the system around them. A practical internal explanation can distinguish aggregate use, named attribution and content capture in ordinary language.</p>
+<p>Explain why each is collected, who can see it and how someone can report an unexpected sensitive value. Avoid describing the system as “anonymous analytics” if named accounts or linkable identifiers are retained.</p>
+<p>When the collection changes, update the explanation and the matrix together. A promise based on last month’s configuration is not a useful description of today’s system.</p>
+<p>Finally, test the deletion and access workflow with harmless sample records. A policy that cannot be executed during a quiet afternoon is unlikely to improve under the pressure of an incident.</p>
+<h2 id="better-observability-starts-with-restraint">Better observability starts with restraint</h2>
+<p>The purpose of an audit trail is to support a justified decision. It is not to preserve everything a tool happened to encounter.</p>
+<p>GitHub’s capture controls make important distinctions possible, while November’s reporting update makes measurement gaps easier to notice. Neither removes the need to decide what your organisation actually needs.</p>
+<p>The strongest first question is still the simplest: what can we leave out and continue to answer the question honestly?</p>
+<h2 id="go-deeper">Go deeper</h2>
+<p>👉 For the wider retention problem, explore <a href="https://bookpilot.org/books/data-retention-mistake/"><em>The Data Retention Mistake</em></a>. This English-language guide covers storage limitation, deletion policies, backups and employee records. It is not a Copilot configuration manual.</p>
+<h2 id="sources">Sources</h2>
+<ol>
+<li><a href="https://github.blog/changelog/2026-10-12-client-telemetry-user-attribution-and-configurable-capture/">GitHub: Client telemetry user attribution and configurable capture, 12 October 2026</a>.</li>
+<li><a href="https://github.blog/changelog/2026-11-05-usage-metrics-api-flags-telemetry-and-version-gaps/">GitHub: Usage metrics API flags telemetry and version gaps, 5 November 2026</a>.</li>
+<li><a href="https://github.blog/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/">GitHub: Usage reports now include a user ID column, 2 December 2026</a>.</li>
+<li><a href="https://github.blog/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/">GitHub: Copilot usage metrics API adds user pull request activity, 4 December 2026</a>.</li>
+</ol>
+<aside class="author-box"><span class="avatar" aria-hidden="true">BP</span><div><h2 style="margin-top:0;font-size:1.1rem">About the author — BookPilot Editorial Team</h2><p>The BookPilot Editorial Team publishes practical guides on AI, privacy and publishing for BookPilot AI.</p></div></aside>
+<aside class="cta"><h2>Turn your idea into a book — and find its readers</h2><p>BookPilot helps you build a professionally structured book from one idea, then find readers and run the campaign in the same place.</p><p><a class="bp-btn bp-btn--primary bp-btn--lg" href="https://bookpilot.org/books/">Browse books on BookPilot</a> <a class="bp-btn bp-btn--secondary bp-btn--lg" href="https://bookpilot.org/app#/signup">Start free</a></p><p class="meta">Free plan, no card required. Your manuscript is never used to train any AI model.</p>
+</aside>
+</article></main><nav class="home-arrow home-arrow--bottom" aria-label="Back to home"><a href="/" aria-label="Back to home"><span class="home-arrow__icon" aria-hidden="true">←</span> Back to home</a></nav>
+<footer class="bp-footer"><div class="bp-footer__inner">
+<div><a class="bp-logo" href="https://bookpilot.org/"><span class="bp-logo__mark" aria-hidden="true"></span>BookPilot <span class="bp-logo__ai">AI</span></a><p>Your AI marketing manager for books. Upload your book, find your readers, create your ads, launch your campaign, and discover which ads actually sell.</p></div>
+<div><h4>Product</h4><ul><li><a href="https://bookpilot.org/#how">How it works</a></li><li><a href="https://bookpilot.org/books/">Books</a></li><li><a href="https://bookpilot.org/book-auditor/">Book Quality Auditor</a></li><li><a href="../">Blog</a></li><li><a href="https://bookpilot.org/sell-your-book/">Sell your book</a></li></ul></div>
+<div><h4>Account</h4><ul><li><a href="https://bookpilot.org/app#/signup">Create an account</a></li><li><a href="https://bookpilot.org/app#/signin">Sign in</a></li></ul></div>
+<div><h4>Legal</h4><ul><li><a href="https://bookpilot.org/privacy.html">Privacy policy</a></li><li><a href="https://bookpilot.org/terms.html">Terms of service</a></li><li><a href="https://bookpilot.org/cookies.html">Cookie policy</a></li><li><a href="https://bookpilot.org/contact/">Contact</a></li></ul></div>
+</div><div class="bp-footer__legal">© 2026 BookPilot AI. Advertising results depend on your book, your market and your budget — nothing here is a promise of sales. Articles are general information, not legal advice. <span>Built in Europe</span></div></footer></body></html>
