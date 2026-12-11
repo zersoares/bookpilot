@@ -3,7 +3,15 @@
   525,
   840
  ],
+ "30-day-gdpr-challenge": [
+  594,
+  840
+ ],
  "abundance-os": [
+  525,
+  840
+ ],
+ "accessible-store-audit": [
   525,
   840
  ],
@@ -12,6 +20,10 @@
   840
  ],
  "agentes-ia": [
+  525,
+  840
+ ],
+ "ai-at-work-without-breaking-gdpr": [
   525,
   840
  ],
@@ -43,12 +55,20 @@
   525,
   840
  ],
+ "being-well": [
+  525,
+  840
+ ],
  "being-well-abridged": [
   525,
   840
  ],
- "being-well": [
+ "beyond-the-text-code": [
   525,
+  840
+ ],
+ "business-hacked": [
+  594,
   840
  ],
  "business-plan-2030": [
@@ -59,8 +79,20 @@
   525,
   840
  ],
+ "chatgpt-claude-or-gemini": [
+  525,
+  840
+ ],
+ "chatgpt-for-the-job-hunt": [
+  525,
+  840
+ ],
  "chatgpt-web": [
   560,
+  840
+ ],
+ "claude-code": [
+  525,
   840
  ],
  "claude-code-2": [
@@ -68,10 +100,6 @@
   840
  ],
  "claude-code-beginners": [
-  525,
-  840
- ],
- "claude-code": [
   525,
   840
  ],
@@ -95,8 +123,20 @@
   525,
   840
  ],
+ "cloud-exit-drill": [
+  525,
+  840
+ ],
  "comfyui": [
   627,
+  840
+ ],
+ "cyber-insurance-evidence-file": [
+  525,
+  840
+ ],
+ "data-retention-mistake": [
+  594,
   840
  ],
  "dont-trust-the-voice": [
@@ -107,8 +147,24 @@
   560,
   840
  ],
+ "employees-data-risk": [
+  594,
+  840
+ ],
+ "fake-customer-problem": [
+  525,
+  840
+ ],
  "field-kit": [
   840,
+  840
+ ],
+ "free-business-tools": [
+  525,
+  840
+ ],
+ "freelancers-data-protection": [
+  594,
   840
  ],
  "future-skills-2030": [
@@ -231,8 +287,20 @@
   594,
   840
  ],
+ "o-manual-do-passaporte-de-produto": [
+  525,
+  840
+ ],
  "online-business": [
   560,
+  840
+ ],
+ "privacy-safe-online-shop": [
+  594,
+  840
+ ],
+ "public-doesnt-mean-permission": [
+  525,
   840
  ],
  "rise-above": [
@@ -243,15 +311,11 @@
   502,
   840
  ],
- "series-ecommerce-hr": [
-  649,
-  840
- ],
  "series-ecommerce": [
   649,
   840
  ],
- "series-healthcare-hr": [
+ "series-ecommerce-hr": [
   649,
   840
  ],
@@ -259,7 +323,7 @@
   649,
   840
  ],
- "series-hr-hr": [
+ "series-healthcare-hr": [
   649,
   840
  ],
@@ -267,7 +331,7 @@
   649,
   840
  ],
- "series-marketing-hr": [
+ "series-hr-hr": [
   649,
   840
  ],
@@ -275,12 +339,24 @@
   649,
   840
  ],
- "series-saas-hr": [
+ "series-marketing-hr": [
   649,
   840
  ],
  "series-saas": [
   649,
+  840
+ ],
+ "series-saas-hr": [
+  649,
+  840
+ ],
+ "social-media-lexicon-2026": [
+  525,
+  840
+ ],
+ "software-ingredient-list": [
+  525,
   840
  ],
  "space-for-yourself": [
@@ -295,11 +371,115 @@
   512,
   800
  ],
+ "the-accessible-indie-ebook": [
+  525,
+  840
+ ],
+ "the-age-check-without-the-id": [
+  525,
+  840
+ ],
+ "the-ai-content-rights-check": [
+  525,
+  840
+ ],
+ "the-ai-monitoring-audit": [
+  525,
+  840
+ ],
+ "the-cloud-exit-playbook": [
+  525,
+  840
+ ],
+ "the-cold-chain-cyber-plan": [
+  525,
+  840
+ ],
+ "the-cyber-near-miss-log": [
+  525,
+  840
+ ],
+ "the-digital-identity-wallet-ready-business": [
+  525,
+  840
+ ],
+ "the-honest-checkout": [
+  525,
+  840
+ ],
+ "the-immutable-data-problem": [
+  525,
+  840
+ ],
+ "the-invisible-camera": [
+  525,
+  840
+ ],
+ "the-privacy-smart-customer-club": [
+  525,
+  840
+ ],
+ "the-product-passport-playbook": [
+  525,
+  840
+ ],
+ "the-product-support-clock": [
+  525,
+  840
+ ],
+ "the-qr-code-checkpoint": [
+  525,
+  840
+ ],
+ "the-quantum-question": [
+  525,
+  840
+ ],
+ "the-re-identification-test": [
+  525,
+  840
+ ],
+ "the-restore-test": [
+  525,
+  840
+ ],
+ "the-sbom-starter-kit": [
+  525,
+  840
+ ],
+ "the-software-ingredient-label": [
+  525,
+  840
+ ],
+ "the-update-pipeline": [
+  525,
+  840
+ ],
+ "the-wallet-ready-business": [
+  525,
+  840
+ ],
+ "third-party-risk": [
+  525,
+  840
+ ],
+ "update-trust-chain": [
+  525,
+  840
+ ],
  "what-is-truth": [
   525,
   840
  ],
  "who-are-you-hiring": [
+  525,
+  840
+ ],
+ "who-gets-remote-access": [
+  525,
+  840
+ ],
+ "who-is-responsible-ai": [
   525,
   840
  ],

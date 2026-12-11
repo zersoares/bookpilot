@@ -43,12 +43,26 @@ export const env = {
   stripeWebhookSecret: read("STRIPE_WEBHOOK_SECRET"),
   // Collect VAT at checkout with Stripe Tax. Off by default: Stripe refuses to
   // create a checkout session until Stripe Tax is set up in the account.
+  // Stripe's Managed Payments does not support Connect (transfer_group), so seller checkouts opt out of it where it is on by default.
+  stripeDisableManagedPayments: /^(1|true|yes|on)$/i.test(read("STRIPE_DISABLE_MANAGED_PAYMENTS") || ""),
   stripeAutomaticTax: /^(1|true|yes|on)$/i.test(read("STRIPE_AUTOMATIC_TAX") || ""),
+
+  // Seller payouts move real money. They stay a dry run (logged, nothing sent)
+  // until this is set to "true" — see bookpilot-seller-payouts.mjs.
+  // Delivery of a seller's book: the secret that signs download links, and the
+  // Resend sender used for the buyer's receipt (same pair as books-receipt).
+  downloadSecret: read("BOOKPILOT_DOWNLOAD_SECRET"),
+  resendApiKey: read("RESEND_API_KEY"),
+  mailFrom: read("BOOKS_MAIL_FROM"),
+  sellerPayoutsLive: /^(1|true|yes|on)$/i.test(read("SELLER_PAYOUTS_LIVE") || ""),
 
   // --- Meta Marketing API ---------------------------------------------
   metaAppId: read("META_APP_ID"),
   metaAppSecret: read("META_APP_SECRET"),
   metaRedirectUri: read("META_REDIRECT_URI"),
+  // Any string you choose; pasted into the app's Webhooks settings in the
+  // Meta dashboard so Meta can confirm the callback URL is ours.
+  metaWebhookVerifyToken: read("META_WEBHOOK_VERIFY_TOKEN"),
   // --- Pinterest Ads API (read-only) ------------------------------------
   pinterestAppId: read("PINTEREST_APP_ID"),
   pinterestAppSecret: read("PINTEREST_APP_SECRET"),
@@ -94,6 +108,7 @@ export function capabilities() {
     database: Boolean(env.supabaseUrl && env.supabaseAnonKey),
     ai: Boolean(env.anthropicKey),
     billing: Boolean(env.stripeSecret),
+    sellerPayments: Boolean(env.stripeSecret && env.stripeWebhookSecret),
     meta: Boolean(env.metaAppId && env.metaAppSecret && env.metaRedirectUri),
     pinterest: Boolean(env.pinterestAppId && env.pinterestAppSecret && env.pinterestRedirectUri),
     tiktok: Boolean(env.tiktokAppId && env.tiktokAppSecret && env.tiktokAuthUrl),

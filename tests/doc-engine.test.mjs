@@ -535,3 +535,86 @@ test("XML from the manuscript is escaped in every container format", () => {
     assert.ok(!buffer.includes("<tags>"), `${name} did not escape the manuscript`);
   }
 });
+
+// ---------------------------------------------------------------------
+// Regressions found building a real book end to end (2026-11-16)
+// ---------------------------------------------------------------------
+
+test("a panel's title is never stranded at the foot of a page", () => {
+  const filler = "A line of ordinary body text that fills the page.";
+  // Vary how much precedes the panel so that, somewhere in the sweep, the
+  // title would fall on the last line of a page if it were free to.
+  for (let n = 1; n <= 45; n += 1) {
+    const content = `${Array.from({ length: n }, () => filler).join("\n\n")}\n\n:::exercise ZZTITLE\nBodyline one.\n:::`;
+    const laid = layoutBook(sampleBook({
+      sections: [{ id: "c1", kind: "chapter", number: 1, title: "Chapter", blocks: parseManuscript(content) }],
+    }), { print: false });
+    for (const page of laid.pages) {
+      const texts = page.items.filter((op) => op.op === "text");
+      const title = texts.find((op) => op.text === "ZZTITLE");
+      if (!title) continue;
+      assert.ok(
+        texts.some((op) => op.text.startsWith("Bodyline") && op.y > title.y),
+        `the panel title is alone at the bottom of folio ${page.folio} (n=${n})`
+      );
+    }
+  }
+});
+
+test("a pipe table becomes a list instead of a paragraph of pipes", () => {
+  const blocks = parseManuscript(`Before.
+
+| Data | Keep for |
+| --- | --- |
+| Newsletter list | Until unsubscribe |
+| Invoices | As the tax law requires |
+
+After.`);
+  assert.deepEqual(blocks.map((b) => b.type), ["paragraph", "list", "paragraph"]);
+  assert.equal(blocks[1].items.length, 2);
+  const first = blocks[1].items[0].map((r) => r.text).join("");
+  assert.equal(first, "Newsletter list — Until unsubscribe");
+  assert.equal(blocks[1].items[0][0].bold, true, "the first cell leads");
+  assert.ok(!blocks.some((b) => b.runs && b.runs.some((r) => r.text.includes("|"))), "no pipes survive");
+});
+
+test("a wider table labels each cell with its column heading", () => {
+  const [list] = parseManuscript("| Tool | Where | Agreement |\n|---|---|---|\n| Mail | EU | Yes |");
+  assert.equal(list.items[0].map((r) => r.text).join(""), "Mail — Where: EU; Agreement: Yes");
+});
+
+test("a line that merely contains a pipe is still prose", () => {
+  const [block] = parseManuscript("Use the | character sparingly.");
+  assert.equal(block.type, "paragraph");
+});
+
+test("a stored contents section does not print a second, empty Contents page", () => {
+  const book = assembleBook({
+    project: { title: "T", language: "en" },
+    parts: [],
+    chapters: [
+      { id: "toc", kind: "front", front_type: "toc", title: "Contents", content: "", sort_order: 1 },
+      { id: "ch", kind: "chapter", number: 1, title: "One", content: "Words.", sort_order: 5 },
+    ],
+    visuals: [],
+  });
+  assert.deepEqual(book.sections.map((s) => s.front_type || s.kind), ["chapter"]);
+});
+
+test("planned but empty sections are not printed: no title-only pages, no contents entries", () => {
+  const project = { title: "T", language: "en", theme_id: "editorial", trim_size: "6x9" };
+  const rows = [
+    { id: "ti", kind: "front", front_type: "title_page", title: "", content: "", sort_order: 1 },
+    { id: "ded", kind: "front", front_type: "dedication", title: "Dedication", content: "", sort_order: 2 },
+    { id: "ch", kind: "chapter", number: 1, title: "One", content: "Words.", sort_order: 10 },
+    { id: "ch2", kind: "chapter", number: 2, title: "Two", content: "", sort_order: 11 },
+    { id: "a", kind: "bonus", front_type: "resources", title: "Where to Look It Up", content: "", sort_order: 20 },
+    { id: "b", kind: "bonus", front_type: "glossary", title: "Glossary", content: "  \n ", sort_order: 21 },
+    { id: "c", kind: "back", front_type: "about_author", title: "About the Author", content: "Bio.", sort_order: 22 },
+  ];
+  const ids = (options) => assembleBook({ project, parts: [], chapters: rows, visuals: [] }, options).sections.map((s) => s.id);
+
+  assert.deepEqual(ids(), ["ti", "ch", "c"], "the title page comes from the book's details; only sections with words print");
+  assert.deepEqual(ids({ includeEmpty: true }).sort(), ["a", "b", "c", "ch", "ch2", "ded", "ti"].sort(),
+    "the publication check still sees every planned section, so it can say which are empty");
+});

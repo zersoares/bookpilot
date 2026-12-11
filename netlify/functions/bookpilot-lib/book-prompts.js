@@ -180,7 +180,7 @@ image or a phrase, and none should promise a result.`,
   // =================================================================
   book_architecture: {
     label: "Book Builder · architecture",
-    effort: "high",
+    effort: "medium",
     max_tokens: 12000,
     system: `${BOOK_RULES}
 
@@ -762,8 +762,8 @@ Sections requested: {{sections}}`,
   // =================================================================
   editorial_review: {
     label: "Book Builder · editorial review",
-    effort: "high",
-    max_tokens: 6000,
+    effort: "medium",
+    max_tokens: 12000,
     system: `${BOOK_RULES}
 
 You are the Editorial Director. You read a chapter as a commissioning
