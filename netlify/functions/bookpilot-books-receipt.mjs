@@ -734,6 +734,69 @@ export const BOOKS = {
       ["EPUB", "The-Quantum-Question-bk-d9355a5ca8.epub"],
     ],
   },
+  plink_1Up6l3LfqCbvloYwD5NnJdyj: {
+    lang: "en",
+    name: "The Small Business Quantum Readiness Check",
+    page: "thanks-the-small-business-quantum-readiness-check-bk-d84206f577.html",
+    files: [
+      ["PDF", "The-Small-Business-Quantum-Readiness-Check-v2-bk-d84206f577.pdf"],
+      ["EPUB", "The-Small-Business-Quantum-Readiness-Check-v2-bk-d84206f577.epub"],
+    ],
+  },
+  plink_1Up6ljLfqCbvloYwcjPvqaBa: {
+    lang: "en",
+    name: "The Cyber Insurance Readiness Test",
+    page: "thanks-the-cyber-insurance-readiness-test-bk-a6acc25892.html",
+    files: [
+      ["PDF", "The-Cyber-Insurance-Readiness-Test-v1-bk-a6acc25892.pdf"],
+      ["EPUB", "The-Cyber-Insurance-Readiness-Test-v1-bk-a6acc25892.epub"],
+    ],
+  },
+  plink_1Up6mFLfqCbvloYw1WCxPPkt: {
+    lang: "en",
+    name: "AI Governance",
+    page: "thanks-ai-governance-bk-3bab3f4b88.html",
+    files: [
+      ["PDF", "AI-Governance-bk-3bab3f4b88.pdf"],
+      ["EPUB", "AI-Governance-bk-3bab3f4b88.epub"],
+    ],
+  },
+  plink_1Up6moLfqCbvloYw7fEHcc8F: {
+    lang: "en",
+    name: "KI-Governance",
+    page: "thanks-ki-governance-bk-afd4b026b7.html",
+    files: [
+      ["PDF", "KI-Governance-bk-afd4b026b7.pdf"],
+      ["EPUB", "KI-Governance-bk-afd4b026b7.epub"],
+    ],
+  },
+  plink_1Up6nJLfqCbvloYwc8lDyf3S: {
+    lang: "en",
+    name: "When Software Causes Harm",
+    page: "thanks-when-software-causes-harm-bk-632a7c71fa.html",
+    files: [
+      ["PDF", "When-Software-Causes-Harm-bk-632a7c71fa.pdf"],
+      ["EPUB", "When-Software-Causes-Harm-bk-632a7c71fa.epub"],
+    ],
+  },
+  plink_1Up6nlLfqCbvloYwhU4Er5lG: {
+    lang: "en",
+    name: "The AI Hiring Decision",
+    page: "thanks-the-ai-hiring-decision-bk-59ba4eec5e.html",
+    files: [
+      ["PDF", "The-AI-Hiring-Decision-bk-59ba4eec5e.pdf"],
+      ["EPUB", "The-AI-Hiring-Decision-bk-59ba4eec5e.epub"],
+    ],
+  },
+  plink_1Up6oCLfqCbvloYwmNNwv3BK: {
+    lang: "en",
+    name: "Prove the Age, Not the Identity",
+    page: "thanks-prove-the-age-not-the-identity-bk-866821283a.html",
+    files: [
+      ["PDF", "Prove-the-Age-Not-the-Identity-bk-866821283a.pdf"],
+      ["EPUB", "Prove-the-Age-Not-the-Identity-bk-866821283a.epub"],
+    ],
+  },
 };
 
 const TEXT = {

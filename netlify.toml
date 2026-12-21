@@ -1309,3 +1309,108 @@
   for = "/books/thanks-the-quantum-question-bk-d9355a5ca8.html"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/books/The-Small-Business-Quantum-Readiness-Check-v2-bk-d84206f577.pdf"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/books/The-Small-Business-Quantum-Readiness-Check-v2-bk-d84206f577.epub"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/books/thanks-the-small-business-quantum-readiness-check-bk-d84206f577.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/books/The-Cyber-Insurance-Readiness-Test-v1-bk-a6acc25892.pdf"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/books/The-Cyber-Insurance-Readiness-Test-v1-bk-a6acc25892.epub"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/books/thanks-the-cyber-insurance-readiness-test-bk-a6acc25892.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/books/AI-Governance-bk-3bab3f4b88.pdf"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/books/AI-Governance-bk-3bab3f4b88.epub"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/books/thanks-ai-governance-bk-3bab3f4b88.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/books/KI-Governance-bk-afd4b026b7.pdf"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/books/KI-Governance-bk-afd4b026b7.epub"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/books/thanks-ki-governance-bk-afd4b026b7.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/books/When-Software-Causes-Harm-bk-632a7c71fa.pdf"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/books/When-Software-Causes-Harm-bk-632a7c71fa.epub"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/books/thanks-when-software-causes-harm-bk-632a7c71fa.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/books/The-AI-Hiring-Decision-bk-59ba4eec5e.pdf"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/books/The-AI-Hiring-Decision-bk-59ba4eec5e.epub"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/books/thanks-the-ai-hiring-decision-bk-59ba4eec5e.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/books/Prove-the-Age-Not-the-Identity-bk-866821283a.pdf"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/books/Prove-the-Age-Not-the-Identity-bk-866821283a.epub"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/books/thanks-prove-the-age-not-the-identity-bk-866821283a.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
