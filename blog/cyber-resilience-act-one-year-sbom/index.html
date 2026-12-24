@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Year to the Cyber Resilience Act: Start Your SBOM Before Your Customers Ask for It — BookPilot AI Blog</title>
+<meta name="description" content="The EU Cyber Resilience Act applies in full from 11 December 2027. Here is a 12-month SBOM plan for small software teams, with formats, free tools and a checklist.">
+<meta name="keywords" content="Cyber Resilience Act SBOM; CRA 11 December 2027; software bill of materials small teams; SBOM formats SPDX CycloneDX; CRA vulnerability handling; SBOM tools open source; From the Book">
+<link rel="canonical" href="https://bookpilot.org/blog/cyber-resilience-act-one-year-sbom/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="BookPilot AI"><meta property="og:title" content="One Year to the Cyber Resilience Act: Start Your SBOM Before Your Customers Ask for It"><meta property="og:description" content="The EU Cyber Resilience Act applies in full from 11 December 2027. Here is a 12-month SBOM plan for small software teams, with formats, free tools and a checklist."><meta property="og:url" content="https://bookpilot.org/blog/cyber-resilience-act-one-year-sbom/"><meta property="og:image" content="https://bookpilot.org/assets/blog/cyber-resilience-act-one-year-sbom.jpg"><meta property="og:image:alt" content="Flat illustration: a stack of small boxes, a laptop, a clipboard with check marks and a shield on a lilac sideboard with a potted lavender">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="One Year to the Cyber Resilience Act: Start Your SBOM Before Your Customers Ask for It"><meta name="twitter:description" content="The EU Cyber Resilience Act applies in full from 11 December 2027. Here is a 12-month SBOM plan for small software teams, with formats, free tools and a checklist."><meta name="twitter:image" content="https://bookpilot.org/assets/blog/cyber-resilience-act-one-year-sbom.jpg">
+<meta property="article:author" content="BookPilot Editorial Team"><meta property="article:section" content="From the Book"><meta property="article:published_time" content="2026-12-24">
+<link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/fonts/fonts.css"><link rel="stylesheet" href="../../assets/css/blog.css"><link rel="stylesheet" href="/assets/css/home-arrow.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "One Year to the Cyber Resilience Act: Start Your SBOM Before Your Customers Ask for It",
+  "description": "The EU Cyber Resilience Act applies in full from 11 December 2027. Here is a 12-month SBOM plan for small software teams, with formats, free tools and a checklist.",
+  "url": "https://bookpilot.org/blog/cyber-resilience-act-one-year-sbom/",
+  "mainEntityOfPage": "https://bookpilot.org/blog/cyber-resilience-act-one-year-sbom/",
+  "image": "https://bookpilot.org/assets/blog/cyber-resilience-act-one-year-sbom.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "BookPilot Editorial Team",
+    "description": "The BookPilot Editorial Team publishes practical guides on AI, privacy and publishing for BookPilot AI."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "BookPilot AI",
+    "url": "https://bookpilot.org/"
+  },
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "articleSection": "From the Book",
+  "inLanguage": "en",
+  "wordCount": 1519,
+  "keywords": "Cyber Resilience Act SBOM; CRA 11 December 2027; software bill of materials small teams; SBOM formats SPDX CycloneDX; CRA vulnerability handling; SBOM tools open source; From the Book"
+}</script></head>
+<body><a class="bp-skip-link" href="#main">Skip to content</a>
+<header class="bp-nav"><div class="bp-nav__inner">
+<a class="bp-logo" href="https://bookpilot.org/"><span class="bp-logo__mark" aria-hidden="true"></span>BookPilot <span class="bp-logo__ai">AI</span></a>
+<nav class="bp-nav__links" aria-label="Sections">
+<a class="bp-nav__link" href="https://bookpilot.org/#write">Write a book</a>
+<a class="bp-nav__link" href="https://bookpilot.org/book-auditor/">Book Quality Auditor</a>
+<a class="bp-nav__link" href="https://bookpilot.org/#how">How it works</a>
+<a class="bp-nav__link" href="https://bookpilot.org/#pricing">Pricing</a>
+<a class="bp-nav__link" href="https://bookpilot.org/#faq">FAQ</a>
+<a class="bp-nav__link" href="https://bookpilot.org/books/">Books</a>
+<a class="bp-nav__link" href="../" aria-current="page">Blog</a>
+</nav>
+<div class="bp-nav__actions"><a class="bp-btn bp-btn--ghost bp-btn--sm" href="https://bookpilot.org/app#/signin">Sign in</a><a class="bp-btn bp-btn--primary bp-btn--sm" href="https://bookpilot.org/app#/signup">Start free</a></div>
+</div></header>
+<nav class="home-arrow home-arrow--top" aria-label="Back to home"><a href="/" aria-label="Back to home"><span class="home-arrow__icon" aria-hidden="true">←</span> Home</a></nav>
+<main id="main"><article class="article">
+<p><a href="../">← All articles</a></p>
+<span class="badge">From the Book</span>
+<h1>One Year to the Cyber Resilience Act: Start Your SBOM Before Your Customers Ask for It</h1>
+<p class="lead">A practical guide for founders, engineering leads and small software teams. This article is for general information only and is not legal advice. Facts are checked as of 14 December 2026.</p>
+<div class="byline"><span class="avatar" aria-hidden="true">BP</span><span>By <strong>BookPilot Editorial Team</strong> · <time datetime="2026-12-24">2026-12-24</time> · 8 min read</span></div>
+<figure class="article-banner"><img src="/assets/blog/cyber-resilience-act-one-year-sbom.jpg" alt="Flat illustration: a stack of small boxes, a laptop, a clipboard with check marks and a shield on a lilac sideboard with a potted lavender" width="1280" height="720" loading="eager" decoding="async"></figure>
+<nav class="toc" aria-label="Table of contents"><strong>On this page</strong><ol><li><a href="#the-cra-dates-in-one-place">The CRA dates in one place</a></li>
+<li><a href="#does-the-cra-apply-to-you">Does the CRA apply to you?</a></li>
+<li><a href="#where-the-sbom-fits">Where the SBOM fits</a></li>
+<li><a href="#two-formats-are-enough-spdx-and-cyclonedx">Two formats are enough: SPDX and CycloneDX</a></li>
+<li><a href="#a-realistic-12-month-plan-for-a-small-team">A realistic 12-month plan for a small team</a></li>
+<li><a href="#free-tools-to-start-with">Free tools to start with</a></li>
+<li><a href="#an-sbom-checklist-for-small-teams">An SBOM checklist for small teams</a></li>
+<li><a href="#what-an-sbom-is-not">What an SBOM is not</a></li>
+<li><a href="#the-bottom-line">The bottom line</a></li>
+<li><a href="#go-deeper">Go deeper</a></li>
+<li><a href="#sources">Sources</a></li>
+</ol></nav>
+<p>On 11 December 2026, the clock hit one year. On 11 December 2027, the EU Cyber Resilience Act (CRA) starts to apply in full to software and hardware products sold in the EU. That includes the essential cybersecurity requirements and CE marking.</p>
+<p>For a small team, "one year" can sound like plenty of time. It is not. The CRA asks for things that take months to build: a risk assessment, vulnerability handling, technical documentation and, for some products, a third-party assessment. One piece of that is both cheap and useful to start with right now: a Software Bill of Materials, or SBOM.</p>
+<h2 id="the-cra-dates-in-one-place">The CRA dates in one place</h2>
+<p>The CRA is Regulation (EU) 2024/2847. The European Commission's CRA page gives the key dates:</p>
+<ul>
+<li><strong>10 December 2024:</strong> the CRA entered into force.</li>
+<li><strong>11 September 2026:</strong> reporting obligations apply. Slovakia's National Security Authority (NBÚ) notes that these cover products placed on the market earlier too.</li>
+<li><strong>11 December 2027:</strong> the main obligations apply, including the essential requirements and CE marking.</li>
+</ul>
+<p>The NBÚ also points out that the rules on notifying conformity assessment bodies have applied since 11 June 2026. If your product will need a notified body, capacity could be tight in 2027.</p>
+<p>After 11 December 2027, products with digital elements may only be made available on the EU market if they meet the essential requirements in Part I of Annex I, and if the manufacturer's processes meet the vulnerability handling requirements in Part II. Importers and distributors must check this before selling (Articles 19 and 20, as the NBÚ summarises them). That is where your customers come in: the businesses further down the chain will start asking what is inside your software.</p>
+<p>Penalties are real. The IoT Security Foundation says breaches of key requirements can mean fines of up to €15 million or 2.5% of global annual turnover, whichever is higher, and products can be withdrawn from the EU market.</p>
+<h2 id="does-the-cra-apply-to-you">Does the CRA apply to you?</h2>
+<p>Not every software team is in scope. Three points from the NBÚ guidance help to sort this out:</p>
+<ul>
+<li>The decisive test is whether a product's intended purpose or reasonably foreseeable use includes a direct or indirect logical or physical data connection to a device or network (Article 2(1)). The Commission's page says this covers apps and computer programs as well as connected hardware.</li>
+<li>"Remote data processing solutions" can be part of a product too, if their absence would stop the product performing one of its functions (Article 3, point 2).</li>
+<li>There are exclusions in Article 2(2) to (7), so check those as well.</li>
+</ul>
+<p>Products already on the market before 11 December 2027 are only caught later if they undergo a substantial modification (Article 69(2)). For hardware, each unit is assessed separately. If you are unsure where you stand, start with a product inventory. It is the first step of the NBÚ's own 12-month plan.</p>
+<h2 id="where-the-sbom-fits">Where the SBOM fits</h2>
+<p>Annex I, Part II is about handling vulnerabilities. According to the NBÚ, it requires manufacturers, among other things, to identify and document the components in the product, including by drawing up an SBOM that covers at the very least the top-level dependencies. ENISA's Technical Advisory describes the same idea: an SBOM should be drawn up in a commonly used, machine-readable format.</p>
+<p>Why this matters in practice: you cannot fix a vulnerable component you do not know you have. ENISA explains that an SBOM lets teams match their component inventory against publicly disclosed vulnerabilities and respond when new ones appear.</p>
+<p>One honest caveat. ENISA states that its advisory is not a legal interpretation of the CRA, and that it describes best practices that may go beyond the legal requirements. Use it as a practical guide, and check the details of your obligations with the regulation or a lawyer.</p>
+<h2 id="two-formats-are-enough-spdx-and-cyclonedx">Two formats are enough: SPDX and CycloneDX</h2>
+<p>ENISA's advisory, published on 22 October 2026 and written with micro, small and medium enterprises in mind, says almost 73% of organisations use CycloneDX or SPDX. In short:</p>
+<ul>
+<li><strong>SPDX</strong> has a long history in licence and component tracking. Version 2.2.1 is an ISO standard (ISO/IEC 5962:2021), and ENISA's table lists version 3.0.1 as the current one.</li>
+<li><strong>CycloneDX</strong> has a security focus and native support for VEX (Vulnerability Exploitability eXchange). It is ratified as ECMA-424.</li>
+</ul>
+<p>Pick one. Both can be stored as JSON, and conversion tools exist (ENISA mentions OpenSSF's Protobom) if a customer needs the other.</p>
+<h2 id="a-realistic-12-month-plan-for-a-small-team">A realistic 12-month plan for a small team</h2>
+<p>The NBÚ suggests organising CRA work in four phases: map what the CRA covers, assess risks and gaps, implement the measures, and demonstrate conformity. Here is how an SBOM workstream can sit inside that. It is our suggestion, not a legal requirement.</p>
+<p><strong>December to February: know what you ship.</strong>
+List your products and their dependencies. Decide on one format. Generate a first SBOM by hand, even if it is imperfect.</p>
+<p><strong>March to May: automate it.</strong>
+ENISA recommends starting with build-time integration: add SBOM generation as a stage in your existing CI pipeline and store the SBOM next to the build artefacts. That captures dependencies when they are best known, with minimal change to your infrastructure.</p>
+<p><strong>June to September: connect it to vulnerabilities.</strong>
+Feed each SBOM into a vulnerability scanner, decide who triages what, and write down how fast you respond. Part II of Annex I also expects a coordinated vulnerability disclosure policy and a contact address for reports (NBÚ).</p>
+<p><strong>October to December: prove it.</strong>
+Keep the SBOM of each release. The NBÚ notes that the technical documentation includes information on your vulnerability handling processes, so make sure you can show how you identify and track components. ENISA adds that retaining historical SBOMs supports forensic analysis and compliance demonstration.</p>
+<h2 id="free-tools-to-start-with">Free tools to start with</h2>
+<p>ENISA's advisory lists open-source tools you can wire into a CI/CD pipeline. A few examples from its table:</p>
+<ul>
+<li><strong>Generate:</strong> Syft, cdxgen, the CycloneDX plugins (for example for npm and Maven) and Microsoft's sbom-tool.</li>
+<li><strong>Validate and score:</strong> the CycloneDX CLI, the SPDX online validator and sbomqs.</li>
+<li><strong>Look up vulnerabilities:</strong> Grype, Trivy, OSV-Scanner, OWASP Dependency-Check and OWASP Dependency-Track.</li>
+</ul>
+<p>ENISA calls its list indicative rather than exhaustive, so pick tools that fit your stack. For a yardstick on what a complete SBOM should contain, CISA, the NSA, the FBI and international partners published <em>2026 Minimum Elements for a Software Bill of Materials</em> on 29 July 2026. It replaces the 2021 NTIA minimum elements.</p>
+<h2 id="an-sbom-checklist-for-small-teams">An SBOM checklist for small teams</h2>
+<ul>
+<li>☐ Listed every product we place on the EU market and decided whether the CRA applies.</li>
+<li>☐ Named one owner for the SBOM and for vulnerability triage.</li>
+<li>☐ Chosen one format (SPDX or CycloneDX) and one generation tool.</li>
+<li>☐ Generating an SBOM automatically in CI on every release build.</li>
+<li>☐ Covering at least top-level dependencies, and aiming for the full tree.</li>
+<li>☐ Storing each release's SBOM with its build artefacts.</li>
+<li>☐ Scanning SBOMs against vulnerability databases on a schedule, not just at release.</li>
+<li>☐ Defined how fast we assess and fix a vulnerable component.</li>
+<li>☐ Published a vulnerability reporting contact and a disclosure policy.</li>
+<li>☐ Decided what we share with customers, with our lawyer's input.</li>
+</ul>
+<h2 id="what-an-sbom-is-not">What an SBOM is not</h2>
+<p>An SBOM does not make your software secure. It is a list. It tells you what you would need to patch, not whether you patched it. It also goes stale: a file generated in March says nothing about the package someone added in June, which is why automation matters more than a perfect first version.</p>
+<h2 id="the-bottom-line">The bottom line</h2>
+<p>You have a year. A small team that starts with an inventory this month, adds SBOM generation to CI in the spring and ties it to vulnerability triage by autumn will reach December 2027 with real evidence instead of a rushed document. And when a customer, distributor or importer asks what is inside your product, you will have an answer.</p>
+<h2 id="go-deeper">Go deeper</h2>
+<p><em>The SBOM Starter Kit: A Practical Software Component Inventory and Vulnerability Tracking Guide for Small Software Teams</em> walks through a simple workflow to create, check, maintain and use an SBOM: scope, inventory, format, generation, validation, vulnerability lookup, triage, protection and customer use, with templates, a real worked run and CRA context based on the ENISA Technical Advisory.</p>
+<p><strong><a href="https://bookpilot.org/books/the-sbom-starter-kit/">Get The SBOM Starter Kit on BookPilot</a></strong></p>
+<h2 id="sources">Sources</h2>
+<p>All sources were opened on 14 December 2026.</p>
+<ul>
+<li>European Commission, Cyber Resilience Act (dates of entry into force and application): <a href="https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act">digital-strategy.ec.europa.eu</a></li>
+<li>National Security Authority of Slovakia (NBÚ), "One Year Until CE: What to Get Done by December 11, 2027" (11 December 2026): <a href="https://cra.nbu.gov.sk/en/one-year-until-ce-what-to-get-done-by-december-11-2027/">cra.nbu.gov.sk</a></li>
+<li>IoT Security Foundation, "Cyber Resilience Act – One year to go" (11 December 2026): <a href="https://www.iotsecurityfoundation.org/cra-one-year-to-go/">iotsecurityfoundation.org</a></li>
+<li>ENISA, Technical Advisory for Software Bill of Materials (published 22 October 2026): <a href="https://www.enisa.europa.eu/publications/enisa-technical-advisory-for-software-bill-of-materials">enisa.europa.eu</a></li>
+<li>CISA, 2026 Minimum Elements for a Software Bill of Materials (SBOM), 29 July 2026: <a href="https://www.cisa.gov/resources-tools/resources/2026-minimum-elements-software-bill-materials-sbom">cisa.gov</a></li>
+<li>Regulation (EU) 2024/2847 (Cyber Resilience Act): <a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng">EUR-Lex</a></li>
+<li>SPDX: <a href="https://spdx.dev/">spdx.dev</a> · CycloneDX: <a href="https://cyclonedx.org/">cyclonedx.org</a></li>
+</ul>
+<aside class="author-box"><span class="avatar" aria-hidden="true">BP</span><div><h2 style="margin-top:0;font-size:1.1rem">About the author — BookPilot Editorial Team</h2><p>The BookPilot Editorial Team publishes practical guides on AI, privacy and publishing for BookPilot AI.</p></div></aside>
+<aside class="cta"><h2>Turn your idea into a book — and find its readers</h2><p>BookPilot helps you build a professionally structured book from one idea, then find readers and run the campaign in the same place.</p><p><a class="bp-btn bp-btn--primary bp-btn--lg" href="https://bookpilot.org/books/">Browse books on BookPilot</a> <a class="bp-btn bp-btn--secondary bp-btn--lg" href="https://bookpilot.org/app#/signup">Start free</a></p><p class="meta">Free plan, no card required. Your manuscript is never used to train any AI model.</p>
+</aside>
+</article></main><nav class="home-arrow home-arrow--bottom" aria-label="Back to home"><a href="/" aria-label="Back to home"><span class="home-arrow__icon" aria-hidden="true">←</span> Back to home</a></nav>
+<footer class="bp-footer"><div class="bp-footer__inner">
+<div><a class="bp-logo" href="https://bookpilot.org/"><span class="bp-logo__mark" aria-hidden="true"></span>BookPilot <span class="bp-logo__ai">AI</span></a><p>Your AI marketing manager for books. Upload your book, find your readers, create your ads, launch your campaign, and discover which ads actually sell.</p></div>
+<div><h4>Product</h4><ul><li><a href="https://bookpilot.org/#how">How it works</a></li><li><a href="https://bookpilot.org/books/">Books</a></li><li><a href="https://bookpilot.org/book-auditor/">Book Quality Auditor</a></li><li><a href="../">Blog</a></li><li><a href="https://bookpilot.org/sell-your-book/">Sell your book</a></li></ul></div>
+<div><h4>Account</h4><ul><li><a href="https://bookpilot.org/app#/signup">Create an account</a></li><li><a href="https://bookpilot.org/app#/signin">Sign in</a></li></ul></div>
+<div><h4>Legal</h4><ul><li><a href="https://bookpilot.org/privacy.html">Privacy policy</a></li><li><a href="https://bookpilot.org/terms.html">Terms of service</a></li><li><a href="https://bookpilot.org/cookies.html">Cookie policy</a></li><li><a href="https://bookpilot.org/contact/">Contact</a></li></ul></div>
+</div><div class="bp-footer__legal">© 2026 BookPilot AI. Advertising results depend on your book, your market and your budget — nothing here is a promise of sales. Articles are general information, not legal advice. <span>Built in Europe</span></div></footer></body></html>
