@@ -97,8 +97,14 @@ export default async (req) => {
   try {
     valid = await stripe.verifyWebhook(raw, signature);
   } catch (err) {
-    console.error("[bookpilot] webhook not configured:", err.message);
-    return json({ error: { message: "Not configured" } }, 501);
+    if (err?.code === "not_configured") {
+      console.error("[bookpilot] webhook not configured:", err.message);
+      return json({ error: { message: "Not configured" } }, 501);
+    }
+    // A fault in the check itself is not a missing setting. Say so, and let
+    // Stripe retry.
+    console.error("[bookpilot] webhook signature check failed:", err);
+    return json({ error: { message: "Signature check failed" } }, 500);
   }
   if (!valid) {
     console.warn("[bookpilot] rejected Stripe webhook with bad signature");

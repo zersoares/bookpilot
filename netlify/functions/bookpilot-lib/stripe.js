@@ -5,6 +5,9 @@
 // so it is written directly rather than pulling in the SDK — see
 // bookpilot/README.md § "Why there is no build step".
 
+// Imported, not the global: Netlify runs these functions on Node 18, where
+// ES modules have no global `crypto`.
+import { webcrypto as crypto } from "node:crypto";
 import { env } from "./env.js";
 import { Errors } from "./errors.js";
 

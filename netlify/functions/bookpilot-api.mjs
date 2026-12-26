@@ -7,6 +7,7 @@
 // RLS policies in bookpilot/sql/002_rls.sql are therefore the boundary:
 // even a mistake in a filter below cannot return another account's rows.
 
+import { randomUUID } from "node:crypto";
 import { withGuards, json, readJson, pathSegments } from "./bookpilot-lib/http.js";
 import { authenticate } from "./bookpilot-lib/auth.js";
 import { dbAsService, databaseReachable } from "./bookpilot-lib/db.js";
@@ -1176,7 +1177,7 @@ async function handleTrackingSites(ctx, method, segments, body) {
     const name = v.str(body.name, "Site name", { max: 120, required: true });
     const domain = v.str(body.domain, "Domain", { max: 200, required: true })
       .replace(/^https?:\/\//, "").replace(/\/.*$/, "").toLowerCase();
-    const publicKey = `bp_${crypto.randomUUID().replace(/-/g, "")}`;
+    const publicKey = `bp_${randomUUID().replace(/-/g, "")}`;
     const site = await ctx.db.insert("tracking_sites", {
       user_id: ctx.user.id, name, domain, public_key: publicKey,
     });
