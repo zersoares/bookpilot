@@ -6,6 +6,9 @@
 // account, and it names the provider so a state issued for one platform
 // can never be accepted by another's callback.
 
+// Imported, not the global: Netlify runs these functions on Node 18, where
+// ES modules have no global `crypto`.
+import { webcrypto as crypto } from "node:crypto";
 import { Errors } from "./errors.js";
 
 async function hmac(secret, value) {

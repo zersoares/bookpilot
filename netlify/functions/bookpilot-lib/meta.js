@@ -11,6 +11,9 @@
 // and that token is stored in the integrations table, which
 // `authenticated` has no grant on (see 002_rls.sql).
 
+// Imported, not the global: Netlify runs these functions on Node 18, where
+// ES modules have no global `crypto`.
+import { webcrypto as crypto } from "node:crypto";
 import { env } from "./env.js";
 import { Errors } from "./errors.js";
 

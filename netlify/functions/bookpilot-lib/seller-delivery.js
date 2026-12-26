@@ -11,6 +11,9 @@
 // touches the network (`db`, `storage`, `mail`) is passed in, so the rules can
 // be tested without any of it.
 
+// Imported, not the global: Netlify runs these functions on Node 18, where
+// ES modules have no global `crypto`.
+import { webcrypto as crypto } from "node:crypto";
 import { env } from "./env.js";
 
 export const MAX_DOWNLOADS = 10;
