@@ -22,3 +22,11 @@
 
 #cards a.blog-card__read{display:block}
 #cards a.blog-card__read:hover{background:var(--bp-primary);color:#fff;text-decoration:none}
+
+/* Restore side spacing lost when the blog hero shorthand overrides .wrap. */
+.wrap.hero{padding-left:24px;padding-right:24px}
+@media(max-width:360px){
+ body:has(#cards) .bp-nav__inner{padding-left:16px;padding-right:16px;gap:8px}
+ body:has(#cards) .bp-nav__actions{gap:4px}
+ body:has(#cards) .bp-nav__actions .bp-btn--sm{padding-left:8px;padding-right:8px}
+}
