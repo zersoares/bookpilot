@@ -160,6 +160,15 @@ export const BOOKS = {
       ["EPUB", "100-Prompts-for-Meta-AI-bk-0c068db84e.epub"],
     ],
   },
+  plink_1UtQQJLfqCbvloYwZpk634nQ: {
+    lang: "en",
+    name: "100 Prompts for Meta AI",
+    page: "thanks-100-prompts-meta-ai-bk-0c068db84e.html",
+    files: [
+      ["PDF", "100-Prompts-for-Meta-AI-bk-0c068db84e.pdf"],
+      ["EPUB", "100-Prompts-for-Meta-AI-bk-0c068db84e.epub"],
+    ],
+  },
   plink_1UVs4uLfqCbvloYwVuVnj7mK: {
     lang: "en",
     name: "The AI Data Leak",
@@ -178,7 +187,25 @@ export const BOOKS = {
       ["EPUB", "The-Hidden-Cost-of-AI-bk-420a654b0c.epub"],
     ],
   },
+  plink_1UtQS9LfqCbvloYw5BtZt1p4: {
+    lang: "en",
+    name: "The Hidden Cost of AI",
+    page: "thanks-hidden-cost-of-ai-bk-420a654b0c.html",
+    files: [
+      ["PDF", "The-Hidden-Cost-of-AI-bk-420a654b0c.pdf"],
+      ["EPUB", "The-Hidden-Cost-of-AI-bk-420a654b0c.epub"],
+    ],
+  },
   plink_1UVs8HLfqCbvloYwyLEENKa0: {
+    lang: "en",
+    name: "Your Data Is the Target",
+    page: "thanks-your-data-is-the-target-bk-ec7b432d59.html",
+    files: [
+      ["PDF", "Your-Data-Is-the-Target-bk-ec7b432d59.pdf"],
+      ["EPUB", "Your-Data-Is-the-Target-bk-ec7b432d59.epub"],
+    ],
+  },
+  plink_1UtQSeLfqCbvloYwppJY91Sk: {
     lang: "en",
     name: "Your Data Is the Target",
     page: "thanks-your-data-is-the-target-bk-ec7b432d59.html",
@@ -196,6 +223,15 @@ export const BOOKS = {
       ["EPUB", "Who-Are-You-Hiring-bk-4d3d5e57b5.epub"],
     ],
   },
+  plink_1UtQSZLfqCbvloYwasKXVD4n: {
+    lang: "en",
+    name: "Who Are You Hiring?",
+    page: "thanks-who-are-you-hiring-bk-4d3d5e57b5.html",
+    files: [
+      ["PDF", "Who-Are-You-Hiring-bk-4d3d5e57b5.pdf"],
+      ["EPUB", "Who-Are-You-Hiring-bk-4d3d5e57b5.epub"],
+    ],
+  },
   plink_1UVsAwLfqCbvloYwzv2FGiBf: {
     lang: "en",
     name: "The AI Invoice Scam Survival Guide",
@@ -205,7 +241,25 @@ export const BOOKS = {
       ["EPUB", "The-AI-Invoice-Scam-Survival-Guide-bk-b66809f4b1.epub"],
     ],
   },
+  plink_1UtQRlLfqCbvloYwe75a8EDy: {
+    lang: "en",
+    name: "The AI Invoice Scam Survival Guide",
+    page: "thanks-ai-invoice-scam-bk-b66809f4b1.html",
+    files: [
+      ["PDF", "The-AI-Invoice-Scam-Survival-Guide-bk-b66809f4b1.pdf"],
+      ["EPUB", "The-AI-Invoice-Scam-Survival-Guide-bk-b66809f4b1.epub"],
+    ],
+  },
   plink_1UVsBqLfqCbvloYwP6G6ahaA: {
+    lang: "en",
+    name: "Before You Give AI the Keys",
+    page: "thanks-before-you-give-ai-the-keys-bk-cd9cb960c1.html",
+    files: [
+      ["PDF", "Before-You-Give-AI-the-Keys-bk-cd9cb960c1.pdf"],
+      ["EPUB", "Before-You-Give-AI-the-Keys-bk-cd9cb960c1.epub"],
+    ],
+  },
+  plink_1UtQRqLfqCbvloYw3rSsY9Gq: {
     lang: "en",
     name: "Before You Give AI the Keys",
     page: "thanks-before-you-give-ai-the-keys-bk-cd9cb960c1.html",
@@ -224,7 +278,26 @@ export const BOOKS = {
       ["XLSX", "Connected-App-Audit-Workbook-bk-18f2dd868d.xlsx"],
     ],
   },
+  plink_1UtQSBLfqCbvloYw2inNN2v6: {
+    lang: "en",
+    name: "The Hidden Risk of Connected Apps",
+    page: "thanks-hidden-risk-connected-apps-bk-18f2dd868d.html",
+    files: [
+      ["PDF", "The-Hidden-Risk-of-Connected-Apps-bk-18f2dd868d.pdf"],
+      ["EPUB", "The-Hidden-Risk-of-Connected-Apps-bk-18f2dd868d.epub"],
+      ["XLSX", "Connected-App-Audit-Workbook-bk-18f2dd868d.xlsx"],
+    ],
+  },
   plink_1UVsDRLfqCbvloYw3Vsk6VqZ: {
+    lang: "en",
+    name: "Don't Trust the Voice",
+    page: "thanks-dont-trust-the-voice-bk-841b07846f.html",
+    files: [
+      ["PDF", "Dont-Trust-The-Voice-bk-841b07846f.pdf"],
+      ["EPUB", "Dont-Trust-The-Voice-bk-841b07846f.epub"],
+    ],
+  },
+  plink_1UtQS3LfqCbvloYwljv8T1pX: {
     lang: "en",
     name: "Don't Trust the Voice",
     page: "thanks-dont-trust-the-voice-bk-841b07846f.html",
@@ -242,7 +315,25 @@ export const BOOKS = {
       ["EPUB", "When-Your-AI-Chatbot-Leaks-Data-bk-d2124e29aa.epub"],
     ],
   },
+  plink_1UtQSYLfqCbvloYw8aqAaSLc: {
+    lang: "en",
+    name: "When Your AI Chatbot Leaks Data",
+    page: "thanks-chatbot-leaks-data-bk-d2124e29aa.html",
+    files: [
+      ["PDF", "When-Your-AI-Chatbot-Leaks-Data-bk-d2124e29aa.pdf"],
+      ["EPUB", "When-Your-AI-Chatbot-Leaks-Data-bk-d2124e29aa.epub"],
+    ],
+  },
   plink_1UXn1dLfqCbvloYwDyhdYFJT: {
+    lang: "en",
+    name: "The Third-Party Risk Problem",
+    page: "thanks-third-party-risk-bk-f7982d6e23.html",
+    files: [
+      ["PDF", "The-Third-Party-Risk-Problem-bk-f7982d6e23.pdf"],
+      ["EPUB", "The-Third-Party-Risk-Problem-bk-f7982d6e23.epub"],
+    ],
+  },
+  plink_1UtQSQLfqCbvloYw1AkVRQF9: {
     lang: "en",
     name: "The Third-Party Risk Problem",
     page: "thanks-third-party-risk-bk-f7982d6e23.html",
@@ -260,6 +351,15 @@ export const BOOKS = {
       ["EPUB", "The-Data-Retention-Mistake-bk-9776ee4f4a.epub"],
     ],
   },
+  plink_1UtQRzLfqCbvloYwb1oadlon: {
+    lang: "en",
+    name: "The Data Retention Mistake",
+    page: "thanks-data-retention-mistake-bk-9776ee4f4a.html",
+    files: [
+      ["PDF", "The-Data-Retention-Mistake-bk-9776ee4f4a.pdf"],
+      ["EPUB", "The-Data-Retention-Mistake-bk-9776ee4f4a.epub"],
+    ],
+  },
   plink_1UXn8QLfqCbvloYw8aOBv6Gt: {
     lang: "en",
     name: "The 30-Day GDPR Challenge",
@@ -268,7 +368,24 @@ export const BOOKS = {
       ["PDF", "The-30-Day-GDPR-Challenge-bk-fb0cb3e622.pdf"],
     ],
   },
+  plink_1UtQRdLfqCbvloYwUqMIYYR7: {
+    lang: "en",
+    name: "The 30-Day GDPR Challenge",
+    page: "thanks-30-day-gdpr-challenge-bk-fb0cb3e622.html",
+    files: [
+      ["PDF", "The-30-Day-GDPR-Challenge-bk-fb0cb3e622.pdf"],
+    ],
+  },
   plink_1UXn9SLfqCbvloYwW5swV3ib: {
+    lang: "en",
+    name: "Who Is Responsible When AI Makes a Mistake?",
+    page: "thanks-who-is-responsible-ai-bk-71361d1b64.html",
+    files: [
+      ["PDF", "Who-Is-Responsible-When-AI-Makes-a-Mistake-bk-71361d1b64.pdf"],
+      ["EPUB", "Who-Is-Responsible-When-AI-Makes-a-Mistake-bk-71361d1b64.epub"],
+    ],
+  },
+  plink_1UtQScLfqCbvloYwxi8xe2GW: {
     lang: "en",
     name: "Who Is Responsible When AI Makes a Mistake?",
     page: "thanks-who-is-responsible-ai-bk-71361d1b64.html",
@@ -286,7 +403,25 @@ export const BOOKS = {
       ["EPUB", "Your-Business-Has-Been-Hacked-bk-1cba4f02c4.epub"],
     ],
   },
+  plink_1UtQSdLfqCbvloYwLPrBqis6: {
+    lang: "en",
+    name: "Your Business Has Been Hacked",
+    page: "thanks-business-hacked-bk-1cba4f02c4.html",
+    files: [
+      ["PDF", "Your-Business-Has-Been-Hacked-bk-1cba4f02c4.pdf"],
+      ["EPUB", "Your-Business-Has-Been-Hacked-bk-1cba4f02c4.epub"],
+    ],
+  },
   plink_1UXnBWLfqCbvloYw1Mb5vBYp: {
+    lang: "en",
+    name: "Your Employees Are Your Biggest Data Risk",
+    page: "thanks-employees-data-risk-bk-c56cf323b3.html",
+    files: [
+      ["PDF", "Your-Employees-Are-Your-Biggest-Data-Risk-bk-c56cf323b3.pdf"],
+      ["EPUB", "Your-Employees-Are-Your-Biggest-Data-Risk-bk-c56cf323b3.epub"],
+    ],
+  },
+  plink_1UtQSfLfqCbvloYwBHOOeJjM: {
     lang: "en",
     name: "Your Employees Are Your Biggest Data Risk",
     page: "thanks-employees-data-risk-bk-c56cf323b3.html",
@@ -304,7 +439,25 @@ export const BOOKS = {
       ["EPUB", "The-Fake-Customer-Problem-bk-67f1a400a3.epub"],
     ],
   },
+  plink_1UtQS4LfqCbvloYwXWCgV6V7: {
+    lang: "en",
+    name: "The Fake Customer Problem",
+    page: "thanks-fake-customer-problem-bk-67f1a400a3.html",
+    files: [
+      ["PDF", "The-Fake-Customer-Problem-bk-67f1a400a3.pdf"],
+      ["EPUB", "The-Fake-Customer-Problem-bk-67f1a400a3.epub"],
+    ],
+  },
   plink_1UXnDZLfqCbvloYwXflzOTMD: {
+    lang: "en",
+    name: "The Hidden Cost of Free Business Tools",
+    page: "thanks-free-business-tools-bk-cde433ef83.html",
+    files: [
+      ["PDF", "The-Hidden-Cost-of-Free-Business-Tools-bk-cde433ef83.pdf"],
+      ["EPUB", "The-Hidden-Cost-of-Free-Business-Tools-bk-cde433ef83.epub"],
+    ],
+  },
+  plink_1UtQSALfqCbvloYwTCHE8Yru: {
     lang: "en",
     name: "The Hidden Cost of Free Business Tools",
     page: "thanks-free-business-tools-bk-cde433ef83.html",
@@ -321,7 +474,24 @@ export const BOOKS = {
       ["PDF", "The-Freelancers-Data-Protection-Guide-bk-f85cc8f802.pdf"],
     ],
   },
+  plink_1UtQS7LfqCbvloYwbnA0xP3k: {
+    lang: "en",
+    name: "The Freelancer’s Data Protection Guide",
+    page: "thanks-freelancers-data-protection-bk-f85cc8f802.html",
+    files: [
+      ["PDF", "The-Freelancers-Data-Protection-Guide-bk-f85cc8f802.pdf"],
+    ],
+  },
   plink_1UXnFaLfqCbvloYwps3xhkbJ: {
+    lang: "en",
+    name: "The Privacy-Safe Online Shop",
+    page: "thanks-privacy-safe-online-shop-bk-36a6151545.html",
+    files: [
+      ["PDF", "The-Privacy-Safe-Online-Shop-bk-36a6151545.pdf"],
+      ["EPUB", "The-Privacy-Safe-Online-Shop-bk-36a6151545.epub"],
+    ],
+  },
+  plink_1UtQSGLfqCbvloYw6e3OoiwW: {
     lang: "en",
     name: "The Privacy-Safe Online Shop",
     page: "thanks-privacy-safe-online-shop-bk-36a6151545.html",
@@ -339,7 +509,25 @@ export const BOOKS = {
       ["EPUB", "The-2026-Social-Media-Lexicon-bk-8d55eec0f1.epub"],
     ],
   },
+  plink_1UtQRcLfqCbvloYwqr9LaOLs: {
+    lang: "en",
+    name: "The 2026 Social Media Lexicon",
+    page: "thanks-social-media-lexicon-2026-bk-8d55eec0f1.html",
+    files: [
+      ["PDF", "The-2026-Social-Media-Lexicon-bk-8d55eec0f1.pdf"],
+      ["EPUB", "The-2026-Social-Media-Lexicon-bk-8d55eec0f1.epub"],
+    ],
+  },
   plink_1UaF6FLfqCbvloYwrxQUeoYk: {
+    lang: "en",
+    name: "Your Suppliers Are Your Security Risk",
+    page: "thanks-suppliers-security-risk-bk-8e0a534fd4.html",
+    files: [
+      ["PDF", "Your-Suppliers-Are-Your-Security-Risk-bk-8e0a534fd4.pdf"],
+      ["EPUB", "Your-Suppliers-Are-Your-Security-Risk-bk-8e0a534fd4.epub"],
+    ],
+  },
+  plink_1UtQShLfqCbvloYwmqcDre8L: {
     lang: "en",
     name: "Your Suppliers Are Your Security Risk",
     page: "thanks-suppliers-security-risk-bk-8e0a534fd4.html",
@@ -366,7 +554,25 @@ export const BOOKS = {
       ["EPUB", "The-Prompt-Injection-Problem-bk-7d1ccc6492.epub"],
     ],
   },
+  plink_1UtQSJLfqCbvloYwOOKEQJHZ: {
+    lang: "en",
+    name: "The Prompt Injection Problem",
+    page: "thanks-prompt-injection-problem-bk-7d1ccc6492.html",
+    files: [
+      ["PDF", "The-Prompt-Injection-Problem-bk-7d1ccc6492.pdf"],
+      ["EPUB", "The-Prompt-Injection-Problem-bk-7d1ccc6492.epub"],
+    ],
+  },
   plink_1UaFCyLfqCbvloYwVaJhHY8o: {
+    lang: "en",
+    name: "The First 24 Hours of a Cyberattack",
+    page: "thanks-first-24-hours-cyberattack-bk-70d5420928.html",
+    files: [
+      ["PDF", "The-First-24-Hours-of-a-Cyberattack-bk-70d5420928.pdf"],
+      ["EPUB", "The-First-24-Hours-of-a-Cyberattack-bk-70d5420928.epub"],
+    ],
+  },
+  plink_1UtQS6LfqCbvloYwdFAbqvUN: {
     lang: "en",
     name: "The First 24 Hours of a Cyberattack",
     page: "thanks-first-24-hours-cyberattack-bk-70d5420928.html",
@@ -384,7 +590,25 @@ export const BOOKS = {
       ["EPUB", "The-AI-Disclosure-Trap-bk-3cd04df078.epub"],
     ],
   },
+  plink_1UtQRiLfqCbvloYwIA5XpiHf: {
+    lang: "en",
+    name: "The AI Disclosure Trap",
+    page: "thanks-ai-disclosure-trap-bk-3cd04df078.html",
+    files: [
+      ["PDF", "The-AI-Disclosure-Trap-bk-3cd04df078.pdf"],
+      ["EPUB", "The-AI-Disclosure-Trap-bk-3cd04df078.epub"],
+    ],
+  },
   plink_1UaFGjLfqCbvloYw5RcRszJM: {
+    lang: "en",
+    name: "The AI Skills Trap",
+    page: "thanks-the-ai-skills-trap-bk-fec3b59860.html",
+    files: [
+      ["PDF", "The-AI-Skills-Trap-bk-fec3b59860.pdf"],
+      ["EPUB", "The-AI-Skills-Trap-bk-fec3b59860.epub"],
+    ],
+  },
+  plink_1UtQRnLfqCbvloYwTy4Clvg5: {
     lang: "en",
     name: "The AI Skills Trap",
     page: "thanks-the-ai-skills-trap-bk-fec3b59860.html",
@@ -402,7 +626,25 @@ export const BOOKS = {
       ["EPUB", "The-Fake-Fix-bk-e617c9ebc8.epub"],
     ],
   },
+  plink_1UtQS4LfqCbvloYwehla90no: {
+    lang: "en",
+    name: "The Fake Fix",
+    page: "thanks-the-fake-fix-bk-e617c9ebc8.html",
+    files: [
+      ["PDF", "The-Fake-Fix-bk-e617c9ebc8.pdf"],
+      ["EPUB", "The-Fake-Fix-bk-e617c9ebc8.epub"],
+    ],
+  },
   plink_1UaFKkLfqCbvloYwXDXq0xRb: {
+    lang: "en",
+    name: "The Breach Came Through Your Supplier",
+    page: "thanks-breach-came-through-your-supplier-bk-488785e76f.html",
+    files: [
+      ["PDF", "The-Breach-Came-Through-Your-Supplier-bk-488785e76f.pdf"],
+      ["EPUB", "The-Breach-Came-Through-Your-Supplier-bk-488785e76f.epub"],
+    ],
+  },
+  plink_1UtQRsLfqCbvloYw74IvkeT0: {
     lang: "en",
     name: "The Breach Came Through Your Supplier",
     page: "thanks-breach-came-through-your-supplier-bk-488785e76f.html",
@@ -420,7 +662,25 @@ export const BOOKS = {
       ["EPUB", "The-Account-Nobody-Remembered-bk-0a510ac513.epub"],
     ],
   },
+  plink_1UtQRfLfqCbvloYwRo9PdkTc: {
+    lang: "en",
+    name: "The Account Nobody Remembered",
+    page: "thanks-account-nobody-remembered-bk-0a510ac513.html",
+    files: [
+      ["PDF", "The-Account-Nobody-Remembered-bk-0a510ac513.pdf"],
+      ["EPUB", "The-Account-Nobody-Remembered-bk-0a510ac513.epub"],
+    ],
+  },
   plink_1UaFMpLfqCbvloYwXTZZH4Yu: {
+    lang: "en",
+    name: "When Automation Goes Wrong",
+    page: "thanks-when-automation-goes-wrong-bk-b4b4fa1a6d.html",
+    files: [
+      ["PDF", "When-Automation-Goes-Wrong-bk-b4b4fa1a6d.pdf"],
+      ["EPUB", "When-Automation-Goes-Wrong-bk-b4b4fa1a6d.epub"],
+    ],
+  },
+  plink_1UtQSVLfqCbvloYwhikfnkl3: {
     lang: "en",
     name: "When Automation Goes Wrong",
     page: "thanks-when-automation-goes-wrong-bk-b4b4fa1a6d.html",
@@ -438,7 +698,25 @@ export const BOOKS = {
       ["EPUB", "Your-Data-Has-More-Than-One-Owner-bk-d560fd7a69.epub"],
     ],
   },
+  plink_1UtQSeLfqCbvloYw10onBvsl: {
+    lang: "en",
+    name: "Your Data Has More Than One Owner",
+    page: "thanks-data-has-more-than-one-owner-bk-d560fd7a69.html",
+    files: [
+      ["PDF", "Your-Data-Has-More-Than-One-Owner-bk-d560fd7a69.pdf"],
+      ["EPUB", "Your-Data-Has-More-Than-One-Owner-bk-d560fd7a69.epub"],
+    ],
+  },
   plink_1UbjbCLfqCbvloYw0ji3BZ88: {
+    lang: "en",
+    name: "Scan Before You Trust",
+    page: "thanks-scan-before-you-trust-bk-88732ab937.html",
+    files: [
+      ["PDF", "Scan-Before-You-Trust-bk-88732ab937.pdf"],
+      ["EPUB", "Scan-Before-You-Trust-bk-88732ab937.epub"],
+    ],
+  },
+  plink_1UtQSMLfqCbvloYw5hYPQnyN: {
     lang: "en",
     name: "Scan Before You Trust",
     page: "thanks-scan-before-you-trust-bk-88732ab937.html",
@@ -456,7 +734,25 @@ export const BOOKS = {
       ["EPUB", "The-AI-Literacy-File-bk-b35fdd9dc4.epub"],
     ],
   },
+  plink_1UtQRmLfqCbvloYwYN86WJsa: {
+    lang: "en",
+    name: "The AI Literacy File",
+    page: "thanks-ai-literacy-file-bk-b35fdd9dc4.html",
+    files: [
+      ["PDF", "The-AI-Literacy-File-bk-b35fdd9dc4.pdf"],
+      ["EPUB", "The-AI-Literacy-File-bk-b35fdd9dc4.epub"],
+    ],
+  },
   plink_1Ubjf3LfqCbvloYwasHbXioF: {
+    lang: "en",
+    name: "The AI Disclosure Playbook",
+    page: "thanks-ai-disclosure-playbook-bk-c875277b13.html",
+    files: [
+      ["PDF", "The-AI-Disclosure-Playbook-bk-c875277b13.pdf"],
+      ["EPUB", "The-AI-Disclosure-Playbook-bk-c875277b13.epub"],
+    ],
+  },
+  plink_1UtQRhLfqCbvloYwEO8HZ13y: {
     lang: "en",
     name: "The AI Disclosure Playbook",
     page: "thanks-ai-disclosure-playbook-bk-c875277b13.html",
@@ -474,7 +770,25 @@ export const BOOKS = {
       ["EPUB", "Before-the-RFP-Arrives-bk-d3ded44d70.epub"],
     ],
   },
+  plink_1UtQRpLfqCbvloYwmNv1cgT3: {
+    lang: "en",
+    name: "Before the RFP Arrives",
+    page: "thanks-before-the-rfp-arrives-bk-d3ded44d70.html",
+    files: [
+      ["PDF", "Before-the-RFP-Arrives-bk-d3ded44d70.pdf"],
+      ["EPUB", "Before-the-RFP-Arrives-bk-d3ded44d70.epub"],
+    ],
+  },
   plink_1UbjgfLfqCbvloYwXDAe3HQ0: {
+    lang: "en",
+    name: "The Cloud Exit Plan",
+    page: "thanks-cloud-exit-plan-bk-d59304db4c.html",
+    files: [
+      ["PDF", "The-Cloud-Exit-Plan-bk-d59304db4c.pdf"],
+      ["EPUB", "The-Cloud-Exit-Plan-bk-d59304db4c.epub"],
+    ],
+  },
+  plink_1UtQRvLfqCbvloYw0vmC2VoT: {
     lang: "en",
     name: "The Cloud Exit Plan",
     page: "thanks-cloud-exit-plan-bk-d59304db4c.html",
@@ -492,7 +806,25 @@ export const BOOKS = {
       ["EPUB", "The-Cyber-Claim-File-bk-4e1d56dbe8.epub"],
     ],
   },
+  plink_1UtQRxLfqCbvloYwu5G0eOPv: {
+    lang: "en",
+    name: "The Cyber Claim File",
+    page: "thanks-cyber-claim-file-bk-4e1d56dbe8.html",
+    files: [
+      ["PDF", "The-Cyber-Claim-File-bk-4e1d56dbe8.pdf"],
+      ["EPUB", "The-Cyber-Claim-File-bk-4e1d56dbe8.epub"],
+    ],
+  },
   plink_1UbjiALfqCbvloYwxtRvYaQz: {
+    lang: "en",
+    name: "Passkeys at Work",
+    page: "thanks-passkeys-at-work-bk-67c3f2207f.html",
+    files: [
+      ["PDF", "Passkeys-at-Work-bk-67c3f2207f.pdf"],
+      ["EPUB", "Passkeys-at-Work-bk-67c3f2207f.epub"],
+    ],
+  },
+  plink_1UtQSFLfqCbvloYwYZMSOzju: {
     lang: "en",
     name: "Passkeys at Work",
     page: "thanks-passkeys-at-work-bk-67c3f2207f.html",
@@ -510,7 +842,25 @@ export const BOOKS = {
       ["EPUB", "The-Wallet-at-Work-bk-5174cd3a86.epub"],
     ],
   },
+  plink_1UtQSTLfqCbvloYwI2gq8zv8: {
+    lang: "en",
+    name: "The Wallet at Work",
+    page: "thanks-the-wallet-at-work-bk-5174cd3a86.html",
+    files: [
+      ["PDF", "The-Wallet-at-Work-bk-5174cd3a86.pdf"],
+      ["EPUB", "The-Wallet-at-Work-bk-5174cd3a86.epub"],
+    ],
+  },
   plink_1UbjjiLfqCbvloYw7RDtNJaD: {
+    lang: "en",
+    name: "The Meeting Bot Is in the Room",
+    page: "thanks-meeting-bot-is-in-the-room-bk-56b8dcc4d3.html",
+    files: [
+      ["PDF", "The-Meeting-Bot-Is-in-the-Room-bk-56b8dcc4d3.pdf"],
+      ["EPUB", "The-Meeting-Bot-Is-in-the-Room-bk-56b8dcc4d3.epub"],
+    ],
+  },
+  plink_1UtQSELfqCbvloYwinLkQRSh: {
     lang: "en",
     name: "The Meeting Bot Is in the Room",
     page: "thanks-meeting-bot-is-in-the-room-bk-56b8dcc4d3.html",
@@ -528,7 +878,25 @@ export const BOOKS = {
       ["EPUB", "From-PDF-to-Peppol-bk-795cb98050.epub"],
     ],
   },
+  plink_1UtQS8LfqCbvloYw0RgP9XLR: {
+    lang: "en",
+    name: "From PDF to Peppol",
+    page: "thanks-from-pdf-to-peppol-bk-795cb98050.html",
+    files: [
+      ["PDF", "From-PDF-to-Peppol-bk-795cb98050.pdf"],
+      ["EPUB", "From-PDF-to-Peppol-bk-795cb98050.epub"],
+    ],
+  },
   plink_1UbjlrLfqCbvloYwClEUQZdw: {
+    lang: "en",
+    name: "The Booking Desk Is a Security Boundary",
+    page: "thanks-booking-desk-security-boundary-bk-d7e400e0e9.html",
+    files: [
+      ["PDF", "The-Booking-Desk-Is-a-Security-Boundary-bk-d7e400e0e9.pdf"],
+      ["EPUB", "The-Booking-Desk-Is-a-Security-Boundary-bk-d7e400e0e9.epub"],
+    ],
+  },
+  plink_1UtQRrLfqCbvloYwqtQTWz6E: {
     lang: "en",
     name: "The Booking Desk Is a Security Boundary",
     page: "thanks-booking-desk-security-boundary-bk-d7e400e0e9.html",
@@ -546,7 +914,25 @@ export const BOOKS = {
       ["EPUB", "Der-Cloud-Exit-Plan-bk-52997f6a4c.epub"],
     ],
   },
+  plink_1UtQS0LfqCbvloYwMG6Mcd6H: {
+    lang: "en",
+    name: "Der Cloud-Exit-Plan",
+    page: "thanks-der-cloud-exit-plan-bk-52997f6a4c.html",
+    files: [
+      ["PDF", "Der-Cloud-Exit-Plan-bk-52997f6a4c.pdf"],
+      ["EPUB", "Der-Cloud-Exit-Plan-bk-52997f6a4c.epub"],
+    ],
+  },
   plink_1UbjwELfqCbvloYwRiKr0rsi: {
+    lang: "en",
+    name: "Die Wallet im Unternehmen",
+    page: "thanks-die-wallet-im-unternehmen-bk-3d0dd2405b.html",
+    files: [
+      ["PDF", "Die-Wallet-im-Unternehmen-bk-3d0dd2405b.pdf"],
+      ["EPUB", "Die-Wallet-im-Unternehmen-bk-3d0dd2405b.epub"],
+    ],
+  },
+  plink_1UtQS2LfqCbvloYwOk4XCzJ8: {
     lang: "en",
     name: "Die Wallet im Unternehmen",
     page: "thanks-die-wallet-im-unternehmen-bk-3d0dd2405b.html",
@@ -563,6 +949,14 @@ export const BOOKS = {
       ["PDF", "Turn-Your-PC-Into-a-Money-Machine-bk-c49f0690e6.pdf"],
     ],
   },
+  plink_1UtQSRLfqCbvloYw9lkfthXd: {
+    lang: "en",
+    name: "Turn Your PC Into a Money Machine",
+    page: "thanks-turn-your-pc-into-a-money-machine-bk-c49f0690e6.html",
+    files: [
+      ["PDF", "Turn-Your-PC-Into-a-Money-Machine-bk-c49f0690e6.pdf"],
+    ],
+  },
   plink_1UbjxnLfqCbvloYwkLYxs8lj: {
     lang: "en",
     name: "Wellness Workbook",
@@ -571,7 +965,24 @@ export const BOOKS = {
       ["PDF", "Wellness-Workbook-bk-5a73322969.pdf"],
     ],
   },
+  plink_1UtQSULfqCbvloYwe2afb2gj: {
+    lang: "en",
+    name: "Wellness Workbook",
+    page: "thanks-wellness-workbook-bk-5a73322969.html",
+    files: [
+      ["PDF", "Wellness-Workbook-bk-5a73322969.pdf"],
+    ],
+  },
   plink_1UdtwjLfqCbvloYwMUC1K6ud: {
+    lang: "en",
+    name: "The Cyber Insurance Evidence File",
+    page: "thanks-cyber-insurance-evidence-file-bk-4481e8a938.html",
+    files: [
+      ["PDF", "The-Cyber-Insurance-Evidence-File-bk-4481e8a938.pdf"],
+      ["EPUB", "The-Cyber-Insurance-Evidence-File-bk-4481e8a938.epub"],
+    ],
+  },
+  plink_1UtQRxLfqCbvloYwRULonTkQ: {
     lang: "en",
     name: "The Cyber Insurance Evidence File",
     page: "thanks-cyber-insurance-evidence-file-bk-4481e8a938.html",
@@ -590,7 +1001,26 @@ export const BOOKS = {
       ["XLSX", "The-Accessible-Store-Audit-Workbook-bk-81bf049312.xlsx"],
     ],
   },
+  plink_1UtQReLfqCbvloYwEgbaLAaT: {
+    lang: "en",
+    name: "The Accessible Store Audit",
+    page: "thanks-accessible-store-audit-bk-81bf049312.html",
+    files: [
+      ["PDF", "The-Accessible-Store-Audit-bk-81bf049312.pdf"],
+      ["EPUB", "The-Accessible-Store-Audit-bk-81bf049312.epub"],
+      ["XLSX", "The-Accessible-Store-Audit-Workbook-bk-81bf049312.xlsx"],
+    ],
+  },
   plink_1Udu1ALfqCbvloYw649nb620: {
+    lang: "en",
+    name: "The Software Ingredient List",
+    page: "thanks-software-ingredient-list-bk-0461a12948.html",
+    files: [
+      ["PDF", "The-Software-Ingredient-List-bk-0461a12948.pdf"],
+      ["EPUB", "The-Software-Ingredient-List-bk-0461a12948.epub"],
+    ],
+  },
+  plink_1UtQSOLfqCbvloYwtkuPxFiA: {
     lang: "en",
     name: "The Software Ingredient List",
     page: "thanks-software-ingredient-list-bk-0461a12948.html",
@@ -608,7 +1038,25 @@ export const BOOKS = {
       ["EPUB", "The-Honest-Checkout-bk-1aaf96183e.epub"],
     ],
   },
+  plink_1UtQSCLfqCbvloYw99gIqVdx: {
+    lang: "en",
+    name: "The Honest Checkout",
+    page: "thanks-the-honest-checkout-bk-1aaf96183e.html",
+    files: [
+      ["PDF", "The-Honest-Checkout-bk-1aaf96183e.pdf"],
+      ["EPUB", "The-Honest-Checkout-bk-1aaf96183e.epub"],
+    ],
+  },
   plink_1Udu2sLfqCbvloYw7FAddkbW: {
+    lang: "en",
+    name: "The Update Trust Chain",
+    page: "thanks-update-trust-chain-bk-3a5b82b839.html",
+    files: [
+      ["PDF", "The-Update-Trust-Chain-bk-3a5b82b839.pdf"],
+      ["EPUB", "The-Update-Trust-Chain-bk-3a5b82b839.epub"],
+    ],
+  },
+  plink_1UtQSSLfqCbvloYwOMTX3KVv: {
     lang: "en",
     name: "The Update Trust Chain",
     page: "thanks-update-trust-chain-bk-3a5b82b839.html",
@@ -653,7 +1101,25 @@ export const BOOKS = {
       ["EPUB", "The-Cloud-Exit-Drill-bk-f10baaca97.epub"],
     ],
   },
+  plink_1UtQRuLfqCbvloYwrFwNuYlY: {
+    lang: "en",
+    name: "The Cloud Exit Drill",
+    page: "thanks-cloud-exit-drill-bk-f10baaca97.html",
+    files: [
+      ["PDF", "The-Cloud-Exit-Drill-bk-f10baaca97.pdf"],
+      ["EPUB", "The-Cloud-Exit-Drill-bk-f10baaca97.epub"],
+    ],
+  },
   plink_1UdwSCLfqCbvloYweg59z7DI: {
+    lang: "en",
+    name: "Who Gets Remote Access?",
+    page: "thanks-who-gets-remote-access-bk-7b19c0ff54.html",
+    files: [
+      ["PDF", "Who-Gets-Remote-Access-bk-7b19c0ff54.pdf"],
+      ["EPUB", "Who-Gets-Remote-Access-bk-7b19c0ff54.epub"],
+    ],
+  },
+  plink_1UtQSZLfqCbvloYwqls9CvO5: {
     lang: "en",
     name: "Who Gets Remote Access?",
     page: "thanks-who-gets-remote-access-bk-7b19c0ff54.html",
@@ -671,7 +1137,25 @@ export const BOOKS = {
       ["EPUB", "The-Product-Support-Clock-bk-b0fa379f91.epub"],
     ],
   },
+  plink_1UtQSILfqCbvloYwrtykJvgn: {
+    lang: "en",
+    name: "The Product Support Clock",
+    page: "thanks-the-product-support-clock-bk-b0fa379f91.html",
+    files: [
+      ["PDF", "The-Product-Support-Clock-bk-b0fa379f91.pdf"],
+      ["EPUB", "The-Product-Support-Clock-bk-b0fa379f91.epub"],
+    ],
+  },
   plink_1UeJFcLfqCbvloYwbBOlillr: {
+    lang: "en",
+    name: "The Age Check Without the ID",
+    page: "thanks-the-age-check-without-the-id-bk-e4b034fa03.html",
+    files: [
+      ["PDF", "The-Age-Check-Without-the-ID-bk-e4b034fa03.pdf"],
+      ["EPUB", "The-Age-Check-Without-the-ID-bk-e4b034fa03.epub"],
+    ],
+  },
+  plink_1UtQRgLfqCbvloYwAafVD5cR: {
     lang: "en",
     name: "The Age Check Without the ID",
     page: "thanks-the-age-check-without-the-id-bk-e4b034fa03.html",
@@ -689,7 +1173,25 @@ export const BOOKS = {
       ["EPUB", "The-QR-Code-Checkpoint-bk-6cef95175f.epub"],
     ],
   },
+  plink_1UtQSLLfqCbvloYwADO8UtV9: {
+    lang: "en",
+    name: "The QR Code Checkpoint",
+    page: "thanks-the-qr-code-checkpoint-bk-6cef95175f.html",
+    files: [
+      ["PDF", "The-QR-Code-Checkpoint-bk-6cef95175f.pdf"],
+      ["EPUB", "The-QR-Code-Checkpoint-bk-6cef95175f.epub"],
+    ],
+  },
   plink_1UeJJ8LfqCbvloYwt1rOI75q: {
+    lang: "en",
+    name: "The Wallet-Ready Business",
+    page: "thanks-the-wallet-ready-business-bk-40786fb3e4.html",
+    files: [
+      ["PDF", "The-Wallet-Ready-Business-bk-40786fb3e4.pdf"],
+      ["EPUB", "The-Wallet-Ready-Business-bk-40786fb3e4.epub"],
+    ],
+  },
+  plink_1UtQSULfqCbvloYwsZrXKOwr: {
     lang: "en",
     name: "The Wallet-Ready Business",
     page: "thanks-the-wallet-ready-business-bk-40786fb3e4.html",
@@ -707,7 +1209,25 @@ export const BOOKS = {
       ["EPUB", "The-Software-Ingredient-Label-bk-d9c3d5a528.epub"],
     ],
   },
+  plink_1UtQSNLfqCbvloYwB2bnSf5r: {
+    lang: "en",
+    name: "The Software Ingredient Label",
+    page: "thanks-the-software-ingredient-label-bk-d9c3d5a528.html",
+    files: [
+      ["PDF", "The-Software-Ingredient-Label-bk-d9c3d5a528.pdf"],
+      ["EPUB", "The-Software-Ingredient-Label-bk-d9c3d5a528.epub"],
+    ],
+  },
   plink_1UeJN3LfqCbvloYw81PY6vbF: {
+    lang: "en",
+    name: "The Cold Chain Cyber Plan",
+    page: "thanks-the-cold-chain-cyber-plan-bk-84eeb37614.html",
+    files: [
+      ["PDF", "The-Cold-Chain-Cyber-Plan-bk-84eeb37614.pdf"],
+      ["EPUB", "The-Cold-Chain-Cyber-Plan-bk-84eeb37614.epub"],
+    ],
+  },
+  plink_1UtQRwLfqCbvloYw4OKe2lGE: {
     lang: "en",
     name: "The Cold Chain Cyber Plan",
     page: "thanks-the-cold-chain-cyber-plan-bk-84eeb37614.html",
@@ -725,7 +1245,25 @@ export const BOOKS = {
       ["EPUB", "The-Product-Passport-Playbook-bk-fdb7b23a54.epub"],
     ],
   },
+  plink_1UtQSGLfqCbvloYwKkPNJODu: {
+    lang: "en",
+    name: "The Product Passport Playbook",
+    page: "thanks-the-product-passport-playbook-bk-fdb7b23a54.html",
+    files: [
+      ["PDF", "The-Product-Passport-Playbook-bk-fdb7b23a54.pdf"],
+      ["EPUB", "The-Product-Passport-Playbook-bk-fdb7b23a54.epub"],
+    ],
+  },
   plink_1Ufh51LfqCbvloYw89Ti1KhY: {
+    lang: "en",
+    name: "The Quantum Question",
+    page: "thanks-the-quantum-question-bk-d9355a5ca8.html",
+    files: [
+      ["PDF", "The-Quantum-Question-bk-d9355a5ca8.pdf"],
+      ["EPUB", "The-Quantum-Question-bk-d9355a5ca8.epub"],
+    ],
+  },
+  plink_1UtQSLLfqCbvloYwoIaF2U8k: {
     lang: "en",
     name: "The Quantum Question",
     page: "thanks-the-quantum-question-bk-d9355a5ca8.html",
@@ -752,7 +1290,25 @@ export const BOOKS = {
       ["EPUB", "The-Cyber-Insurance-Readiness-Test-v1-bk-a6acc25892.epub"],
     ],
   },
+  plink_1UtQRyLfqCbvloYwZA9TlyPz: {
+    lang: "en",
+    name: "The Cyber Insurance Readiness Test",
+    page: "thanks-the-cyber-insurance-readiness-test-bk-a6acc25892.html",
+    files: [
+      ["PDF", "The-Cyber-Insurance-Readiness-Test-v1-bk-a6acc25892.pdf"],
+      ["EPUB", "The-Cyber-Insurance-Readiness-Test-v1-bk-a6acc25892.epub"],
+    ],
+  },
   plink_1Up6mFLfqCbvloYw1WCxPPkt: {
+    lang: "en",
+    name: "AI Governance",
+    page: "thanks-ai-governance-bk-3bab3f4b88.html",
+    files: [
+      ["PDF", "AI-Governance-bk-3bab3f4b88.pdf"],
+      ["EPUB", "AI-Governance-bk-3bab3f4b88.epub"],
+    ],
+  },
+  plink_1UtQRjLfqCbvloYwhMZd71jS: {
     lang: "en",
     name: "AI Governance",
     page: "thanks-ai-governance-bk-3bab3f4b88.html",
@@ -770,7 +1326,25 @@ export const BOOKS = {
       ["EPUB", "KI-Governance-bk-afd4b026b7.epub"],
     ],
   },
+  plink_1UtQSDLfqCbvloYwad5wOFX5: {
+    lang: "en",
+    name: "KI-Governance",
+    page: "thanks-ki-governance-bk-afd4b026b7.html",
+    files: [
+      ["PDF", "KI-Governance-bk-afd4b026b7.pdf"],
+      ["EPUB", "KI-Governance-bk-afd4b026b7.epub"],
+    ],
+  },
   plink_1Up6nJLfqCbvloYwc8lDyf3S: {
+    lang: "en",
+    name: "When Software Causes Harm",
+    page: "thanks-when-software-causes-harm-bk-632a7c71fa.html",
+    files: [
+      ["PDF", "When-Software-Causes-Harm-bk-632a7c71fa.pdf"],
+      ["EPUB", "When-Software-Causes-Harm-bk-632a7c71fa.epub"],
+    ],
+  },
+  plink_1UtQSWLfqCbvloYwmzRZx35Q: {
     lang: "en",
     name: "When Software Causes Harm",
     page: "thanks-when-software-causes-harm-bk-632a7c71fa.html",
@@ -788,7 +1362,25 @@ export const BOOKS = {
       ["EPUB", "The-AI-Hiring-Decision-bk-59ba4eec5e.epub"],
     ],
   },
+  plink_1UtQRlLfqCbvloYwFJ36ezcR: {
+    lang: "en",
+    name: "The AI Hiring Decision",
+    page: "thanks-the-ai-hiring-decision-bk-59ba4eec5e.html",
+    files: [
+      ["PDF", "The-AI-Hiring-Decision-bk-59ba4eec5e.pdf"],
+      ["EPUB", "The-AI-Hiring-Decision-bk-59ba4eec5e.epub"],
+    ],
+  },
   plink_1Up6oCLfqCbvloYwmNNwv3BK: {
+    lang: "en",
+    name: "Prove the Age, Not the Identity",
+    page: "thanks-prove-the-age-not-the-identity-bk-866821283a.html",
+    files: [
+      ["PDF", "Prove-the-Age-Not-the-Identity-bk-866821283a.pdf"],
+      ["EPUB", "Prove-the-Age-Not-the-Identity-bk-866821283a.epub"],
+    ],
+  },
+  plink_1UtQSKLfqCbvloYwVd4ghzzo: {
     lang: "en",
     name: "Prove the Age, Not the Identity",
     page: "thanks-prove-the-age-not-the-identity-bk-866821283a.html",
