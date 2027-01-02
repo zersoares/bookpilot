@@ -36,7 +36,7 @@
   const say = (text, who) => { const m = el('div', { class: 'bc-msg bc-msg--' + who, text }); log.append(m); log.scrollTop = log.scrollHeight; return m; };
   const book = (b) => {
     const acts = el('div', { class: 'bc-acts' });
-    acts.append(el('a', { class: 'bc-buy', href: b.buy, target: b.buy.startsWith('http') ? '_blank' : '_self', rel: 'noopener sponsored', text: b.free ? 'Get it free' : 'Buy' }));
+    acts.append(el('a', { class: 'bc-buy', href: b.buy, target: b.buy.startsWith('http') ? '_blank' : '_self', rel: 'noopener sponsored', text: b.free ? 'Get it free' : (["when-ai-acts","ai-at-work-without-breaking-gdpr","the-small-business-quantum-readiness-check","chatgpt-for-the-job-hunt","chatgpt-claude-or-gemini","claude-skills","ai-data-leak","online-business","after-hours","girlboss","guia-mulher-moderna"].includes(b.id) ? 'Buy on Amazon' : 'Buy') }));
     if (b.page !== b.buy) acts.append(el('a', { class: 'bc-more', href: b.page, text: 'Details' }));
     const c = el('div', { class: 'bc-book' + (b.id === 'chatgpt-web' ? ' bc-book--star' : '') }, el('h3', { text: (b.id === 'chatgpt-web' ? '★ ' : '') + b.title }), el('p', { text: b.why || b.subtitle }), el('p', { text: b.meta }), acts);
     log.append(c);
